@@ -1,0 +1,1541 @@
+<treebank version="2" xml:lang="grc">
+  <sentence struct_id="212245" id="1" document_id="0086-008" analysis="auto">
+    <word id="103663743" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="1000189256" relation="AuxP"/>
+    <word id="103663744" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="1000189256" relation="AuxY"/>
+    <word id="103663745" form="τῆς" div_chapter="1" lemma="ὁ" postag="l-s---fg-" head="103663746" relation="ATR"/>
+    <word id="103663746" form="μαντικῆς" div_chapter="1" lemma="μαντικός" postag="a-s---fg-" head="103663743" relation="ADV"/>
+    <word id="103663747" form="τῆς" div_chapter="1" lemma="ὁ" postag="l-s---fg-" head="103663746" relation="ATR"/>
+    <word id="103663748" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103663751" relation="AuxP"/>
+    <word id="103663749" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103663750" relation="ATR"/>
+    <word id="103663750" form="ὕπνοις" div_chapter="1" lemma="ὕπνος" postag="n-p---md-" head="103663748" relation="ADV" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103663751" form="γινομένης" div_chapter="1" lemma="γίγνομαι" postag="v-sppmfg-" head="103663752" relation="ATR_CO"/>
+    <word id="103663752" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103663746" relation="COORD"/>
+    <word id="103663753" form="λεγομένης" div_chapter="1" lemma="λέγω" postag="v-sppmfg-" head="103663752" relation="ATR_CO"/>
+    <word id="103663754" form="συμβαίνειν" div_chapter="1" lemma="συμβαίνω" postag="v--pna---" head="103663753" relation="OBJ"/>
+    <word id="103663755" form="ἀπὸ" div_chapter="1" lemma="ἀπό" postag="r--------" head="103663754" relation="AuxP"/>
+    <word id="103663756" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103663757" relation="ATR"/>
+    <word id="103663757" form="ἐνυπνίων" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---ng-" head="103663755" relation="ADV" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103663758" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663759" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663761" relation="AuxZ"/>
+    <word id="103663760" form="-τε" div_chapter="1" lemma="τε" postag="c--------" head="103663764" relation="AuxY"/>
+    <word id="103663761" form="καταφρονῆσαι" div_chapter="1" lemma="καταφρονέω" postag="v--ana---" head="103663764" relation="SBJ_CO"/>
+    <word id="103663762" form="ῥᾴδιον" div_chapter="1" lemma="ῥᾴδιος" postag="a-s---nn-" head="1000189256" relation="PNOM"/>
+    <word id="103663763" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663765" relation="AuxZ"/>
+    <word id="103663764" form="-τε" div_chapter="1" lemma="τε" postag="c--------" head="1000189256" relation="COORD"/>
+    <word id="103663765" form="πεισθῆναι" div_chapter="1" lemma="πείθω" postag="v--anp---" head="103663764" relation="SBJ_CO"/>
+    <word id="103663766" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189256" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212246" id="2" document_id="0086-008" analysis="auto">
+    <word id="103663767" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663773" relation="ATR"/>
+    <word id="103663768" form="μὲν" div_chapter="1" lemma="μέν" postag="g--------" head="103663786" relation="AuxY"/>
+    <word id="103663769" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103663786" relation="AuxY"/>
+    <word id="103663770" form="πάντας" div_chapter="1" lemma="πᾶς" postag="p-p---ma-" head="103663771" relation="SBJ_CO"/>
+    <word id="103663771" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663773" relation="COORD"/>
+    <word id="103663772" form="πολλοὺς" div_chapter="1" lemma="πολύς" postag="a-p---ma-" head="103663771" relation="SBJ_CO"/>
+    <word id="103663773" form="ὑπολαμβάνειν" div_chapter="1" lemma="ὑπολαμβάνω" postag="v--pna---" head="103663779" relation="SBJ"/>
+    <word id="103663774" form="ἔχειν" div_chapter="1" lemma="ἔχω" postag="v--pna---" head="103663773" relation="OBJ"/>
+    <word id="103663775" form="τι" div_chapter="1" lemma="τις" postag="p-s---na-" head="103663774" relation="OBJ"/>
+    <word id="103663776" form="σημειῶδες" div_chapter="1" lemma="σημειώδης" postag="a-s---na-" head="103663780" relation="ATR"/>
+    <word id="103663777" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---na-" head="103663778" relation="ATR"/>
+    <word id="103663778" form="ἐνύπνια" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---nn-" head="103663779" relation="SBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103663779" form="παρέχεται" div_chapter="1" lemma="παρέχω" postag="v3spim---" head="103663786" relation="PRED_CO"/>
+    <word id="103663780" form="πίστιν" div_chapter="1" lemma="πίστις" postag="n-s---fa-" head="103663779" relation="OBJ" animacy="nonconc" sense="faith.n.02"/>
+    <word id="103663781" form="ὡς" div_chapter="1" lemma="ὡς" postag="c--------" head="103663784" relation="AuxZ"/>
+    <word id="103663782" form="ἐξ" div_chapter="1" lemma="ἐκ" postag="r--------" head="103663784" relation="AuxP"/>
+    <word id="103663783" form="ἐμπειρίας" div_chapter="1" lemma="ἐμπειρία" postag="n-s---fg-" head="103663782" relation="ADV" animacy="nonconc" sense="experience.n.01"/>
+    <word id="103663784" form="λεγόμενον" div_chapter="1" lemma="λέγω" postag="v-sppmnn-" head="103663779" relation="ADV"/>
+    <word id="103663785" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663786" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="0" relation="COORD"/>
+    <word id="103663787" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663790" relation="ATR"/>
+    <word id="103663788" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103663790" relation="AuxP"/>
+    <word id="103663789" form="ἐνίων" div_chapter="1" lemma="ἔνιοι" postag="a-p---ng-" head="103663788" relation="ADV"/>
+    <word id="103663790" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189257" relation="SBJ"/>
+    <word id="103663791" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103663792" relation="ATR"/>
+    <word id="103663792" form="μαντικὴν" div_chapter="1" lemma="μαντικός" postag="a-s---fa-" head="103663790" relation="SBJ"/>
+    <word id="103663793" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103663790" relation="AuxP"/>
+    <word id="103663794" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103663795" relation="ATR"/>
+    <word id="103663795" form="ἐνυπνίοις" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---nd-" head="103663793" relation="ADV" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103663796" form="οὐκ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663797" relation="AuxZ"/>
+    <word id="103663797" form="ἄπιστον" div_chapter="1" lemma="ἄπιστος" postag="a-s---nn-" head="1000189257" relation="PNOM"/>
+    <word id="103663798" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189257" form="E" lemma="E" postag="z--------" head="103663786" relation="PRED_CO" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212247" id="3" document_id="0086-008" analysis="auto">
+    <word id="103663799" form="ἔχει" div_chapter="1" lemma="ἔχω" postag="v3spia---" head="103663805" relation="PRED_CO"/>
+    <word id="103663800" form="γάρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103663805" relation="AuxY"/>
+    <word id="103663801" form="τινα" div_chapter="1" lemma="τις" postag="p-s---ca-" head="103663802" relation="ATR"/>
+    <word id="103663802" form="λόγον" div_chapter="1" lemma="λόγος" postag="n-s---ma-" head="103663799" relation="OBJ" animacy="nonconc" sense="argument.n.01"/>
+    <word id="103663803" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663804" form="διὸ" div_chapter="1" lemma="διό" postag="d--------" head="103663813" relation="ADV"/>
+    <word id="103663805" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="0" relation="COORD"/>
+    <word id="103663806" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103663813" relation="AuxP"/>
+    <word id="103663807" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103663809" relation="ATR"/>
+    <word id="103663808" form="ἄλλων" div_chapter="1" lemma="ἄλλος" postag="p-p---ng-" head="103663809" relation="ATR"/>
+    <word id="103663809" form="ἐνυπνίων" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---ng-" head="103663806" relation="ADV" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103663810" form="ὁμοίως" div_chapter="1" lemma="ὅμοιος" postag="d--------" head="103663813" relation="ADV"/>
+    <word id="103663811" form="ἄν" div_chapter="1" lemma="ἄν" postag="g--------" head="103663813" relation="AuxY"/>
+    <word id="103663812" form="τις" div_chapter="1" lemma="τις" postag="p-s---cn-" head="103663813" relation="SBJ"/>
+    <word id="103663813" form="οἰηθείη" div_chapter="1" lemma="οἴομαι" postag="v3saop---" head="103663805" relation="PRED_CO"/>
+    <word id="103663814" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212248" id="4" document_id="0086-008" analysis="auto">
+    <word id="103663815" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663820" relation="ATR"/>
+    <word id="103663816" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103663829" relation="AuxY"/>
+    <word id="103663817" form="μηδεμίαν" div_chapter="1" lemma="μηδείς" postag="p-s---fa-" head="103663818" relation="ATR"/>
+    <word id="103663818" form="αἰτίαν" div_chapter="1" lemma="αἰτία" postag="n-s---fa-" head="103663820" relation="OBJ" animacy="nonconc" sense="cause.n.01"/>
+    <word id="103663819" form="εὔλογον" div_chapter="1" lemma="εὔλογος" postag="a-s---nn-" head="1000189258" relation="PNOM"/>
+    <word id="103663820" form="ὁρᾶν" div_chapter="1" lemma="ὁράω" postag="v--pna---" head="103663829" relation="OBJ"/>
+    <word id="103663821" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663822" form="καθ’" div_chapter="1" lemma="κατά" postag="r--------" head="103663825" relation="AuxP"/>
+    <word id="103663823" form="ἣν" div_chapter="1" lemma="ὅς" postag="p-s---fa-" head="103663822" relation="ADV"/>
+    <word id="103663824" form="ἂν" div_chapter="1" lemma="ἄν" postag="g--------" head="103663825" relation="AuxY"/>
+    <word id="103663825" form="γίνοιτο" div_chapter="1" lemma="γίγνομαι" postag="v3spom---" head="103663827" relation="ATR"/>
+    <word id="103663826" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663827" form="τοῦτο" div_chapter="1" lemma="οὗτος" postag="p-s---na-" head="103663828" relation="OBJ"/>
+    <word id="103663828" form="διαπιστεῖν" div_chapter="1" lemma="διαπιστέω" postag="v--pna---" head="103663829" relation="OBJ"/>
+    <word id="103663829" form="ποιεῖ" div_chapter="1" lemma="ποιέω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103663830" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189258" form="E" lemma="E" postag="z--------" head="103663830" relation="UNLINKED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212249" id="5" document_id="0086-008" analysis="auto">
+    <word id="103663831" form="τό" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663835" relation="ATR"/>
+    <word id="103663832" form="τε" div_chapter="1" lemma="τε" postag="c--------" head="103663835" relation="AuxY"/>
+    <word id="103663833" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103663832" relation="AuxY"/>
+    <word id="103663834" form="θεὸν" div_chapter="1" lemma="θεός" postag="n-s---ma-" head="103663835" relation="SBJ" animacy="human" sense="deity.n.01"/>
+    <word id="103663835" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189259" relation="SBJ"/>
+    <word id="103663836" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103663837" relation="ATR"/>
+    <word id="103663837" form="πέμποντα" div_chapter="1" lemma="πέμπω" postag="v-sppama-" head="103663835" relation="SBJ"/>
+    <word id="103663838" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663839" form="πρὸς" div_chapter="1" lemma="πρός" postag="r--------" head="103663835" relation="AuxP"/>
+    <word id="103663840" form="τῇ" div_chapter="1" lemma="ὁ" postag="l-s---fd-" head="103663842" relation="ATR"/>
+    <word id="103663841" form="ἄλλῃ" div_chapter="1" lemma="ἄλλος" postag="p-s---fd-" head="103663842" relation="ATR"/>
+    <word id="103663842" form="ἀλογίᾳ" div_chapter="1" lemma="ἀλογία" postag="n-s---fd-" head="103663839" relation="ADV" animacy="nonconc" sense="irrationality.n.01"/>
+    <word id="103663843" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663844" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="1000189259" relation="AuxY"/>
+    <word id="103663845" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663854" relation="ATR"/>
+    <word id="103663846" form="μὴ" div_chapter="1" lemma="μή" postag="d--------" head="103663854" relation="AuxZ"/>
+    <word id="103663847" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103663848" relation="ATR"/>
+    <word id="103663848" form="βελτίστοις" div_chapter="1" lemma="ἀγαθός" postag="a-p---mds" head="103663851" relation="OBJ_CO"/>
+    <word id="103663849" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103663854" relation="COORD"/>
+    <word id="103663850" form="φρονιμωτάτοις" div_chapter="1" lemma="φρόνιμος" postag="a-p---mds" head="103663849" relation="OBJ_CO"/>
+    <word id="103663851" form="ἀλλὰ" div_chapter="1" lemma="ἀλλά" postag="c--------" head="103663849" relation="COORD"/>
+    <word id="103663852" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103663853" relation="ATR"/>
+    <word id="103663853" form="τυχοῦσι" div_chapter="1" lemma="τυγχάνω" postag="v-papamd-" head="103663851" relation="OBJ_CO"/>
+    <word id="103663854" form="πέμπειν" div_chapter="1" lemma="πέμπω" postag="v--pna---" head="1000189259" relation="SBJ"/>
+    <word id="103663855" form="ἄτοπον" div_chapter="1" lemma="ἄτοπος" postag="a-s---nn-" head="1000189259" relation="PNOM"/>
+    <word id="103663856" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189259" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212250" id="6" document_id="0086-008" analysis="auto">
+    <word id="103663857" form="ἀφαιρεθείσης" div_chapter="1" lemma="ἀφαιρέω" postag="v-sappfg-" head="103663869" relation="ADV"/>
+    <word id="103663858" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103663869" relation="AuxY"/>
+    <word id="103663859" form="τῆς" div_chapter="1" lemma="ὁ" postag="l-s---fg-" head="103663863" relation="ATR"/>
+    <word id="103663860" form="ἀπὸ" div_chapter="1" lemma="ἀπό" postag="r--------" head="103663863" relation="AuxP"/>
+    <word id="103663861" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---mg-" head="103663862" relation="ATR"/>
+    <word id="103663862" form="θεοῦ" div_chapter="1" lemma="θεός" postag="n-s---mg-" head="103663860" relation="ATR" animacy="human" sense="god.n.01"/>
+    <word id="103663863" form="αἰτίας" div_chapter="1" lemma="αἰτία" postag="n-s---fg-" head="103663857" relation="SBJ" animacy="nonconc" sense="cause.n.01"/>
+    <word id="103663864" form="οὐδεμία" div_chapter="1" lemma="οὐδείς" postag="p-s---fn-" head="103663870" relation="ATR"/>
+    <word id="103663865" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---fg-" head="103663866" relation="ATR"/>
+    <word id="103663866" form="ἄλλων" div_chapter="1" lemma="ἄλλος" postag="p-p---fg-" head="103663870" relation="ATR"/>
+    <word id="103663867" form="εὔλογος" div_chapter="1" lemma="εὔλογος" postag="a-s---fn-" head="103663868" relation="PNOM"/>
+    <word id="103663868" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="103663869" relation="SBJ"/>
+    <word id="103663869" form="φαίνεται" div_chapter="1" lemma="φαίνω" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103663870" form="αἰτία" div_chapter="1" lemma="αἰτία" postag="n-s---fn-" head="103663869" relation="SBJ" animacy="nonconc" sense="cause.n.01"/>
+    <word id="103663871" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212251" id="7" document_id="0086-008" analysis="auto">
+    <word id="103663872" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103663890" relation="SBJ"/>
+    <word id="103663873" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103663890" relation="AuxY"/>
+    <word id="103663874" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103663872" relation="AuxP"/>
+    <word id="103663875" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103663874" relation="ATR"/>
+    <word id="103663876" form="ἐφ’" div_chapter="1" lemma="ἐπί" postag="r--------" head="103663884" relation="AuxP"/>
+    <word id="103663877" form="Ἡρακλείαις" div_chapter="1" lemma="Ἡράκλειος" postag="a-p---fd-" head="103663878" relation="ATR"/>
+    <word id="103663878" form="στήλαις" div_chapter="1" lemma="στήλη" postag="n-p---fd-" head="103663876" relation="ATR" animacy="concrete" sense="column.n.06"/>
+    <word id="103663879" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663884" relation="AuxY"/>
+    <word id="103663880" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---mg-" head="103663884" relation="ATR"/>
+    <word id="103663881" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103663880" relation="AuxP"/>
+    <word id="103663882" form="Βορυσθένει" div_chapter="1" lemma="Βορυσθένης" postag="n-s---md-" head="103663881" relation="ATR" animacy="place" sense="river.n.01"/>
+    <word id="103663883" form="προορᾶν" div_chapter="1" lemma="προοράω" postag="v--pna---" head="103663874" relation="ADV"/>
+    <word id="103663884" form="τινάς" div_chapter="1" lemma="τις" postag="p-p---ca-" head="103663883" relation="SBJ"/>
+    <word id="103663885" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663886" form="ὑπὲρ" div_chapter="1" lemma="ὑπέρ" postag="r--------" head="103663889" relation="AuxP"/>
+    <word id="103663887" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103663892" relation="ATR"/>
+    <word id="103663888" form="ἡμετέραν" div_chapter="1" lemma="ἡμέτερος" postag="a-s---fa-" head="103663892" relation="ATR"/>
+    <word id="103663889" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="103663890" relation="OBJ"/>
+    <word id="103663890" form="δόξειεν" div_chapter="1" lemma="δοκέω" postag="v3saoa---" head="0" relation="PRED"/>
+    <word id="103663891" form="ἂν" div_chapter="1" lemma="ἄν" postag="g--------" head="103663890" relation="AuxY"/>
+    <word id="103663892" form="σύνεσιν" div_chapter="1" lemma="σύνεσις" postag="n-s---fa-" head="103663893" relation="OBJ" animacy="nonconc" sense="understanding.n.01"/>
+    <word id="103663893" form="εὑρεῖν" div_chapter="1" lemma="εὑρίσκω" postag="v--ana---" head="103663890" relation="OBJ"/>
+    <word id="103663894" form="τούτων" div_chapter="1" lemma="οὗτος" postag="p-p---ng-" head="103663896" relation="ATR"/>
+    <word id="103663895" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103663896" relation="ATR"/>
+    <word id="103663896" form="ἀρχήν" div_chapter="1" lemma="ἀρχή" postag="n-s---fa-" head="103663893" relation="OBJ" animacy="time" sense="beginning.n.01"/>
+    <word id="103663897" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212252" id="8" document_id="0086-008" analysis="auto">
+    <word id="103663898" form="ἀνάγκη" div_chapter="1" lemma="ἀνάγκη" postag="n-s---fn-" head="1000189260" relation="PNOM" animacy="nonconc" sense="necessity.n.01"/>
+    <word id="103663899" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="1000189260" relation="AuxY"/>
+    <word id="103663900" form="οὖν" div_chapter="1" lemma="οὖν" postag="g--------" head="1000189260" relation="AuxY"/>
+    <word id="103663901" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---na-" head="103663902" relation="ATR"/>
+    <word id="103663902" form="ἐνύπνια" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---na-" head="103663910" relation="SBJ_CO" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103663903" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663910" relation="AuxY"/>
+    <word id="103663904" form="αἴτια" div_chapter="1" lemma="αἴτιος" postag="a-p---na-" head="103663902" relation="CO"/>
+    <word id="103663905" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189260" relation="SBJ"/>
+    <word id="103663906" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663910" relation="AuxY"/>
+    <word id="103663907" form="σημεῖα" div_chapter="1" lemma="σημεῖον" postag="n-p---na-" head="103663910" relation="SBJ_CO" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103663908" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103663909" relation="ATR"/>
+    <word id="103663909" form="γιγνομένων" div_chapter="1" lemma="γίγνομαι" postag="v-pppmng-" head="103663907" relation="ATR"/>
+    <word id="103663910" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663905" relation="COORD"/>
+    <word id="103663911" form="συμπτώματα" div_chapter="1" lemma="σύμπτωμα" postag="n-p---na-" head="103663910" relation="SBJ_CO" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103663912" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663913" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663918" relation="AuxY"/>
+    <word id="103663914" form="πάντα" div_chapter="1" lemma="πᾶς" postag="p-p---na-" head="103663918" relation="OBJ_CO"/>
+    <word id="103663915" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103663918" relation="AuxY"/>
+    <word id="103663916" form="ἔνια" div_chapter="1" lemma="ἔνιοι" postag="a-p---na-" head="103663918" relation="OBJ_CO"/>
+    <word id="103663917" form="τούτων" div_chapter="1" lemma="οὗτος" postag="p-p---ng-" head="103663916" relation="ATR"/>
+    <word id="103663918" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="1000189260" relation="COORD"/>
+    <word id="103663919" form="ἓν" div_chapter="1" lemma="εἷς" postag="m-s---na-" head="103663918" relation="OBJ_CO"/>
+    <word id="103663920" form="μόνον" div_chapter="1" lemma="μόνος" postag="d--------" head="103663919" relation="ADV"/>
+    <word id="103663921" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189260" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212253" id="9" document_id="0086-008" analysis="auto">
+    <word id="103663922" form="λέγω" div_chapter="1" lemma="λέγω" postag="v1spia---" head="103663923" relation="PRED_CO"/>
+    <word id="103663923" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="0" relation="COORD"/>
+    <word id="103663924" form="αἴτιον" div_chapter="1" lemma="αἴτιος" postag="a-s---na-" head="103663922" relation="OBJ"/>
+    <word id="103663925" form="μὲν" div_chapter="1" lemma="μέν" postag="g--------" head="103663957" relation="AuxY"/>
+    <word id="103663926" form="οἷον" div_chapter="1" lemma="οἷος" postag="p-s---na-" head="1000189261" relation="ADV"/>
+    <word id="103663927" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103663928" relation="ATR"/>
+    <word id="103663928" form="σελήνην" div_chapter="1" lemma="σελήνη" postag="n-s---fa-" head="1000189261" relation="SBJ" animacy="natobj" sense="moon.n.01"/>
+    <word id="103663929" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103663930" relation="ATR"/>
+    <word id="103663930" form="ἐκλείπειν" div_chapter="1" lemma="ἐκλείπω" postag="v--pna---" head="103663928" relation="ATR"/>
+    <word id="103663931" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103663932" relation="ATR"/>
+    <word id="103663932" form="ἥλιον" div_chapter="1" lemma="ἥλιος" postag="n-s---ma-" head="103663933" relation="OBJ_CO" animacy="natobj" sense="sun.n.01"/>
+    <word id="103663933" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103663930" relation="COORD"/>
+    <word id="103663934" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103663935" relation="ATR"/>
+    <word id="103663935" form="κόπον" div_chapter="1" lemma="κόπος" postag="n-s---ma-" head="103663933" relation="OBJ_CO" animacy="nonconc" sense="fatigue.n.01"/>
+    <word id="103663936" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---mg-" head="103663937" relation="ATR"/>
+    <word id="103663937" form="πυρετοῦ" div_chapter="1" lemma="πυρετός" postag="n-s---mg-" head="103663935" relation="ATR" animacy="nonconc" sense="fever.n.01"/>
+    <word id="103663938" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663939" form="σημεῖον" div_chapter="1" lemma="σημεῖον" postag="n-s---na-" head="103663946" relation="OBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103663940" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103663957" relation="AuxY"/>
+    <word id="103663941" form="τῆς" div_chapter="1" lemma="ὁ" postag="l-s---fg-" head="103663942" relation="ATR"/>
+    <word id="103663942" form="ἐκλείψεως" div_chapter="1" lemma="ἔκλειψις" postag="n-s---fg-" head="103663939" relation="ATR" animacy="nonconc" sense="eclipse.n.01"/>
+    <word id="103663943" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103663946" relation="ATR"/>
+    <word id="103663944" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103663945" relation="ATR"/>
+    <word id="103663945" form="ἀστέρα" div_chapter="1" lemma="ἀστήρ" postag="n-s---ma-" head="103663946" relation="OBJ" animacy="natobj" sense="star.n.01"/>
+    <word id="103663946" form="εἰσελθεῖν" div_chapter="1" lemma="εἰσέρχομαι" postag="v--ana---" head="1000189261" relation="SBJ"/>
+    <word id="103663947" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663948" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103663950" relation="ATR"/>
+    <word id="103663949" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103663957" relation="AuxY"/>
+    <word id="103663950" form="τραχύτητα" div_chapter="1" lemma="τραχύτης" postag="n-s---fa-" head="1000189261" relation="OBJ" animacy="nonconc" sense="roughness.n.01"/>
+    <word id="103663951" form="τῆς" div_chapter="1" lemma="ὁ" postag="l-s---fg-" head="103663952" relation="ATR"/>
+    <word id="103663952" form="γλώττης" div_chapter="1" lemma="γλῶσσα" postag="n-s---fg-" head="103663950" relation="ATR" animacy="body" sense="tongue.n.01"/>
+    <word id="103663953" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103663954" relation="ATR"/>
+    <word id="103663954" form="πυρέττειν" div_chapter="1" lemma="πυρέσσω" postag="v--pna---" head="103663957" relation="ATR_CO"/>
+    <word id="103663955" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663956" form="σύμπτωμα" div_chapter="1" lemma="σύμπτωμα" postag="n-s---na-" head="103663960" relation="OBJ" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103663957" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103663952" relation="COORD"/>
+    <word id="103663958" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103663959" relation="ATR"/>
+    <word id="103663959" form="βαδίζοντος" div_chapter="1" lemma="βαδίζω" postag="v-sppamg-" head="103663956" relation="ATR"/>
+    <word id="103663960" form="ἐκλείπειν" div_chapter="1" lemma="ἐκλείπω" postag="v--pna---" head="103663957" relation="ATR_CO"/>
+    <word id="103663961" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103663962" relation="ATR"/>
+    <word id="103663962" form="ἥλιον" div_chapter="1" lemma="ἥλιος" postag="n-s---ma-" head="103663960" relation="OBJ" animacy="natobj" sense="sun.n.01"/>
+    <word id="103663963" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189261" form="E" lemma="E" postag="z--------" head="103663923" relation="PRED_CO" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212254" id="10" document_id="0086-008" analysis="auto">
+    <word id="103663964" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663967" relation="AuxZ"/>
+    <word id="103663965" form="-τε" div_chapter="1" lemma="τε" postag="c--------" head="103663973" relation="AuxY"/>
+    <word id="103663966" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103663977" relation="AuxY"/>
+    <word id="103663967" form="σημεῖον" div_chapter="1" lemma="σημεῖον" postag="n-s---nn-" head="103663973" relation="PNOM_CO" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103663968" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103663969" relation="ATR"/>
+    <word id="103663969" form="ἐκλείπειν" div_chapter="1" lemma="ἐκλείπω" postag="v--pna---" head="103663967" relation="ATR"/>
+    <word id="103663970" form="τοῦτ’" div_chapter="1" lemma="οὗτος" postag="p-s---nn-" head="103663971" relation="SBJ"/>
+    <word id="103663971" form="ἐστὶν" div_chapter="1" lemma="εἰμί" postag="v3spia---" head="103663977" relation="PRED_CO"/>
+    <word id="103663972" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663974" relation="AuxZ"/>
+    <word id="103663973" form="-τ’" div_chapter="1" lemma="τε" postag="c--------" head="103663977" relation="AuxY"/>
+    <word id="103663974" form="αἴτιον" div_chapter="1" lemma="αἴτιος" postag="a-s---nn-" head="103663973" relation="PNOM_CO"/>
+    <word id="103663975" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103663976" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663979" relation="AuxZ"/>
+    <word id="103663977" form="-θ’" div_chapter="1" lemma="τε" postag="c--------" head="0" relation="COORD"/>
+    <word id="103663978" form="ἡ" div_chapter="1" lemma="ὁ" postag="l-s---fn-" head="103663979" relation="ATR"/>
+    <word id="103663979" form="ἔκλειψις" div_chapter="1" lemma="ἔκλειψις" postag="n-s---fn-" head="103663967" relation="CO" animacy="nonconc" sense="eclipse.n.01"/>
+    <word id="103663980" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103663981" relation="ATR"/>
+    <word id="103663981" form="βαδίζειν" div_chapter="1" lemma="βαδίζω" postag="v--pna---" head="103663979" relation="ATR"/>
+    <word id="103663982" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189262" form="E" lemma="E" postag="z--------" head="103663977" relation="PRED_CO" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212255" id="11" document_id="0086-008" analysis="auto">
+    <word id="103663983" form="διὸ" div_chapter="1" lemma="διό" postag="d--------" head="103663990" relation="ADV"/>
+    <word id="103663984" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103663985" relation="ATR"/>
+    <word id="103663985" form="συμπτωμάτων" div_chapter="1" lemma="σύμπτωμα" postag="n-p---ng-" head="103663986" relation="ATR" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103663986" form="οὐδὲν" div_chapter="1" lemma="οὐδείς" postag="p-s---nn-" head="103663990" relation="SBJ"/>
+    <word id="103663987" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663989" relation="AuxZ"/>
+    <word id="103663988" form="-τ’" div_chapter="1" lemma="τε" postag="c--------" head="103663989" relation="AuxY"/>
+    <word id="103663989" form="ἀεὶ" div_chapter="1" lemma="ἀεί" postag="d--------" head="103663990" relation="ADV"/>
+    <word id="103663990" form="γίνεται" div_chapter="1" lemma="γίγνομαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103663991" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103663996" relation="AuxZ"/>
+    <word id="103663992" form="-θ’" div_chapter="1" lemma="τε" postag="c--------" head="103663994" relation="AuxY"/>
+    <word id="103663993" form="ὡς" div_chapter="1" lemma="ὡς" postag="c--------" head="103663996" relation="AuxZ"/>
+    <word id="103663994" form="ἐπὶ" div_chapter="1" lemma="ἐπί" postag="r--------" head="103663989" relation="AuxP"/>
+    <word id="103663995" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103663996" relation="ATR"/>
+    <word id="103663996" form="πολύ" div_chapter="1" lemma="πολύς" postag="a-s---na-" head="103663994" relation="ADV"/>
+    <word id="103663997" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212256" id="12" document_id="0086-008" analysis="auto">
+    <word id="103663998" form="ἆρ’" div_chapter="1" lemma="ἆρα" postag="g--------" head="103664008" relation="AuxY"/>
+    <word id="103663999" form="οὖν" div_chapter="1" lemma="οὖν" postag="g--------" head="103664008" relation="AuxY"/>
+    <word id="103664000" form="ἐστὶ" div_chapter="1" lemma="εἰμί" postag="v3spia---" head="103664008" relation="PRED_CO"/>
+    <word id="103664001" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664002" relation="ATR"/>
+    <word id="103664002" form="ἐνυπνίων" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664003" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664003" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---nn-" head="103664000" relation="SBJ"/>
+    <word id="103664004" form="μὲν" div_chapter="1" lemma="μέν" postag="g--------" head="103664008" relation="AuxY"/>
+    <word id="103664005" form="αἴτια" div_chapter="1" lemma="αἴτιος" postag="a-p---nn-" head="103664000" relation="PNOM"/>
+    <word id="103664006" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664007" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---nn-" head="103664009" relation="ATR"/>
+    <word id="103664008" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664009" form="σημεῖα" div_chapter="1" lemma="σημεῖον" postag="n-p---nn-" head="1000189263" relation="SBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664010" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664011" form="οἷον" div_chapter="1" lemma="οἷος" postag="p-s---na-" head="1000189263" relation="AuxC"/>
+    <word id="103664012" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664016" relation="ATR"/>
+    <word id="103664013" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103664016" relation="AuxP"/>
+    <word id="103664014" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103664015" relation="ATR"/>
+    <word id="103664015" form="σῶμα" div_chapter="1" lemma="σῶμα" postag="n-s---na-" head="103664013" relation="ADV" animacy="body" sense="body.n.01"/>
+    <word id="103664016" form="συμβαινόντων" div_chapter="1" lemma="συμβαίνω" postag="v-pppang-" head="103664009" relation="ATR"/>
+    <word id="103664017" form=";" div_chapter="1" lemma=";" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189263" form="E" lemma="E" postag="z--------" head="103664008" relation="PRED_CO" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212257" id="13" document_id="0086-008" analysis="auto">
+    <word id="103664018" form="λέγουσι" div_chapter="1" lemma="λέγω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664019" form="γοῦν" div_chapter="1" lemma="γοῦν" postag="g--------" head="103664018" relation="AuxY"/>
+    <word id="103664020" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664022" relation="AuxZ"/>
+    <word id="103664021" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---mg-" head="103664022" relation="ATR"/>
+    <word id="103664022" form="ἰατρῶν" div_chapter="1" lemma="ἰατρός" postag="n-p---mg-" head="103664024" relation="ATR" animacy="human" sense="doctor.n.01"/>
+    <word id="103664023" form="οἱ" div_chapter="1" lemma="ὁ" postag="l-p---mn-" head="103664024" relation="ATR"/>
+    <word id="103664024" form="χαρίεντες" div_chapter="1" lemma="χαρίεις" postag="a-p---mn-" head="103664018" relation="SBJ"/>
+    <word id="103664025" form="ὅτι" div_chapter="1" lemma="ὅτι" postag="c--------" head="103664018" relation="AuxC"/>
+    <word id="103664026" form="δεῖ" div_chapter="1" lemma="δέω" postag="v3spia---" head="103664025" relation="OBJ"/>
+    <word id="103664027" form="σφόδρα" div_chapter="1" lemma="σφόδρα" postag="d--------" head="103664028" relation="ADV"/>
+    <word id="103664028" form="προσέχειν" div_chapter="1" lemma="προσέχω" postag="v--pna---" head="103664026" relation="SBJ"/>
+    <word id="103664029" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103664030" relation="ATR"/>
+    <word id="103664030" form="ἐνυπνίοις" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---nd-" head="103664028" relation="OBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664031" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212258" id="14" document_id="0086-008" analysis="auto">
+    <word id="103664032" form="εὔλογον" div_chapter="1" lemma="εὔλογος" postag="a-s---nn-" head="1000189264" relation="PNOM"/>
+    <word id="103664033" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="1000189264" relation="AuxY"/>
+    <word id="103664034" form="οὕτως" div_chapter="1" lemma="οὕτως" postag="d--------" head="103664035" relation="ADV"/>
+    <word id="103664035" form="ὑπολαβεῖν" div_chapter="1" lemma="ὑπολαμβάνω" postag="v--ana---" head="1000189264" relation="SBJ"/>
+    <word id="103664036" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664043" relation="AuxY"/>
+    <word id="103664037" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103664039" relation="ATR"/>
+    <word id="103664038" form="μὴ" div_chapter="1" lemma="μή" postag="d--------" head="103664039" relation="AuxZ"/>
+    <word id="103664039" form="τεχνίταις" div_chapter="1" lemma="τεχνίτης" postag="n-p---md-" head="103664045" relation="OBJ_CO" animacy="human" sense="artist.n.01"/>
+    <word id="103664040" form="μέν" div_chapter="1" lemma="μέν" postag="g--------" head="103664043" relation="AuxY"/>
+    <word id="103664041" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664042" form="σκοπουμένοις" div_chapter="1" lemma="σκοπέω" postag="v-pppmmd-" head="103664045" relation="OBJ_CO"/>
+    <word id="103664043" form="δέ" div_chapter="1" lemma="δέ" postag="c--------" head="103664045" relation="AuxY"/>
+    <word id="103664044" form="τι" div_chapter="1" lemma="τις" postag="p-s---na-" head="103664042" relation="OBJ"/>
+    <word id="103664045" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664035" relation="COORD"/>
+    <word id="103664046" form="φιλοσοφοῦσιν" div_chapter="1" lemma="φιλοσοφέω" postag="v-pppamd-" head="103664045" relation="OBJ_CO"/>
+    <word id="103664047" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189264" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212259" id="15" document_id="0086-008" analysis="auto">
+    <word id="103664048" form="αἱ" div_chapter="1" lemma="ὁ" postag="l-p---fn-" head="103664053" relation="ATR"/>
+    <word id="103664049" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664063" relation="AuxY"/>
+    <word id="103664050" form="μεθ’" div_chapter="1" lemma="μετά" postag="r--------" head="103664052" relation="AuxP"/>
+    <word id="103664051" form="ἡμέραν" div_chapter="1" lemma="ἡμέρα" postag="n-s---fa-" head="103664050" relation="ADV" animacy="time" sense="day.n.04"/>
+    <word id="103664052" form="γινόμεναι" div_chapter="1" lemma="γίγνομαι" postag="v-pppmfn-" head="103664053" relation="ATR"/>
+    <word id="103664053" form="κινήσεις" div_chapter="1" lemma="κίνησις" postag="n-p---fn-" head="103664063" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664054" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664055" form="ἂν" div_chapter="1" lemma="ἐάν" postag="c--------" head="103664063" relation="AuxC"/>
+    <word id="103664056" form="μὴ" div_chapter="1" lemma="μή" postag="d--------" head="103664059" relation="AuxZ"/>
+    <word id="103664057" form="σφόδρα" div_chapter="1" lemma="σφόδρα" postag="d--------" head="103664059" relation="ADV"/>
+    <word id="103664058" form="μεγάλαι" div_chapter="1" lemma="μέγας" postag="a-p---fn-" head="103664060" relation="PNOM_CO"/>
+    <word id="103664059" form="ὦσι" div_chapter="1" lemma="εἰμί" postag="v3ppsa---" head="103664055" relation="ADV"/>
+    <word id="103664060" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664059" relation="COORD"/>
+    <word id="103664061" form="ἰσχυραί" div_chapter="1" lemma="ἰσχυρός" postag="a-p---fn-" head="103664060" relation="PNOM_CO"/>
+    <word id="103664062" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664063" form="λανθάνουσι" div_chapter="1" lemma="λανθάνω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664064" form="παρὰ" div_chapter="1" lemma="παρά" postag="r--------" head="103664063" relation="AuxP"/>
+    <word id="103664065" form="μείζους" div_chapter="1" lemma="μέγας" postag="a-p---fac" head="103664068" relation="ATR"/>
+    <word id="103664066" form="τὰς" div_chapter="1" lemma="ὁ" postag="l-p---fa-" head="103664068" relation="ATR"/>
+    <word id="103664067" form="ἐγρηγορικὰς" div_chapter="1" lemma="ἐγρηγορικός" postag="a-p---fa-" head="103664068" relation="ATR"/>
+    <word id="103664068" form="κινήσεις" div_chapter="1" lemma="κίνησις" postag="n-p---fa-" head="103664064" relation="ADV" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664069" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212260" id="16" document_id="0086-008" analysis="auto">
+    <word id="103664070" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="1000189265" relation="AuxP"/>
+    <word id="103664071" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="1000189265" relation="AuxY"/>
+    <word id="103664072" form="τῷ" div_chapter="1" lemma="ὁ" postag="l-s---nd-" head="103664073" relation="ATR"/>
+    <word id="103664073" form="καθεύδειν" div_chapter="1" lemma="καθεύδω" postag="v--pna---" head="103664070" relation="ADV"/>
+    <word id="103664074" form="το-" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103664075" relation="ATR"/>
+    <word id="103664075" form="τοὐναντίον" div_chapter="1" lemma="ἐναντίος" postag="a-s---nn-" head="1000189265" relation="SBJ"/>
+    <word id="103664076" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189265" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212261" id="17" document_id="0086-008" analysis="auto">
+    <word id="103664077" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664082" relation="AuxY"/>
+    <word id="103664078" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664082" relation="AuxY"/>
+    <word id="103664079" form="αἱ" div_chapter="1" lemma="ὁ" postag="l-p---fn-" head="103664080" relation="ATR"/>
+    <word id="103664080" form="μικραὶ" div_chapter="1" lemma="μικρός" postag="a-p---fn-" head="103664082" relation="SBJ"/>
+    <word id="103664081" form="μεγάλαι" div_chapter="1" lemma="μέγας" postag="a-p---fn-" head="103664083" relation="PNOM"/>
+    <word id="103664082" form="δοκοῦσιν" div_chapter="1" lemma="δοκέω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664083" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="103664082" relation="OBJ"/>
+    <word id="103664084" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212262" id="18" document_id="0086-008" analysis="auto">
+    <word id="103664085" form="δῆλον" div_chapter="1" lemma="δῆλος" postag="a-s---nn-" head="1000189266" relation="PNOM"/>
+    <word id="103664086" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="1000189266" relation="AuxY"/>
+    <word id="103664087" form="ἐπὶ" div_chapter="1" lemma="ἐπί" postag="r--------" head="1000189266" relation="AuxP"/>
+    <word id="103664088" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664089" relation="ATR"/>
+    <word id="103664089" form="συμβαινόντων" div_chapter="1" lemma="συμβαίνω" postag="v-pppang-" head="103664087" relation="ADV"/>
+    <word id="103664090" form="κατὰ" div_chapter="1" lemma="κατά" postag="r--------" head="103664089" relation="AuxP"/>
+    <word id="103664091" form="τοὺς" div_chapter="1" lemma="ὁ" postag="l-p---ma-" head="103664092" relation="ATR"/>
+    <word id="103664092" form="ὕπνους" div_chapter="1" lemma="ὕπνος" postag="n-p---ma-" head="103664090" relation="ADV" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664093" form="πολλάκις" div_chapter="1" lemma="πολλάκις" postag="d--------" head="1000189266" relation="ADV"/>
+    <word id="103664094" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189266" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212263" id="19" document_id="0086-008" analysis="auto">
+    <word id="103664095" form="οἴονται" div_chapter="1" lemma="οἴομαι" postag="v3ppim---" head="0" relation="PRED"/>
+    <word id="103664096" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664095" relation="AuxY"/>
+    <word id="103664097" form="κεραυνοῦσθαι" div_chapter="1" lemma="κεραυνόω" postag="v--pnm---" head="103664121" relation="OBJ_CO"/>
+    <word id="103664098" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664121" relation="AuxY"/>
+    <word id="103664099" form="βροντᾶσθαι" div_chapter="1" lemma="βροντάω" postag="v--pnm---" head="103664121" relation="OBJ_CO"/>
+    <word id="103664100" form="μικρῶν" div_chapter="1" lemma="μικρός" postag="a-p---ng-" head="103664101" relation="ATR"/>
+    <word id="103664101" form="ἤχων" div_chapter="1" lemma="ἦχος" postag="n-p---mg-" head="103664105" relation="SBJ" animacy="nonconc" sense="sound.n.01"/>
+    <word id="103664102" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664105" relation="AuxP"/>
+    <word id="103664103" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103664104" relation="ATR"/>
+    <word id="103664104" form="ὠσὶ" div_chapter="1" lemma="οὖς" postag="n-p---nd-" head="103664102" relation="ADV" animacy="body" sense="ear.n.01"/>
+    <word id="103664105" form="γινομένων" div_chapter="1" lemma="γίγνομαι" postag="v-pppmng-" head="103664099" relation="ADV"/>
+    <word id="103664106" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664107" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664109" relation="AuxY"/>
+    <word id="103664108" form="μέλιτος" div_chapter="1" lemma="μέλι" postag="n-s---ng-" head="103664109" relation="OBJ_CO" animacy="concrete" sense="honey.n.01"/>
+    <word id="103664109" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664112" relation="COORD"/>
+    <word id="103664110" form="γλυκέων" div_chapter="1" lemma="γλυκύς" postag="a-p---ng-" head="103664111" relation="ATR"/>
+    <word id="103664111" form="χυμῶν" div_chapter="1" lemma="χυμός" postag="n-p---mg-" head="103664109" relation="OBJ_CO" animacy="concrete" sense="relish.n.03"/>
+    <word id="103664112" form="ἀπολαύειν" div_chapter="1" lemma="ἀπολαύω" postag="v--pna---" head="103664121" relation="OBJ_CO"/>
+    <word id="103664113" form="ἀκαριαίου" div_chapter="1" lemma="ἀκαριαῖος" postag="a-s---ng-" head="103664114" relation="ATR"/>
+    <word id="103664114" form="φλέγματος" div_chapter="1" lemma="φλέγμα" postag="n-s---ng-" head="103664115" relation="SBJ" animacy="concrete" sense="phlegm.n.02"/>
+    <word id="103664115" form="καταρρέοντος" div_chapter="1" lemma="καταρρέω" postag="v-sppamg-" head="103664111" relation="ATR"/>
+    <word id="103664116" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664117" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664121" relation="AuxY"/>
+    <word id="103664118" form="βαδίζειν" div_chapter="1" lemma="βαδίζω" postag="v--pna---" head="103664121" relation="OBJ_CO"/>
+    <word id="103664119" form="διὰ" div_chapter="1" lemma="διά" postag="r--------" head="103664118" relation="AuxP"/>
+    <word id="103664120" form="πυρὸς" div_chapter="1" lemma="πῦρ" postag="n-s---ng-" head="103664119" relation="ADV" animacy="natphen" sense="fire.n.03"/>
+    <word id="103664121" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664095" relation="COORD"/>
+    <word id="103664122" form="θερμαίνεσθαι" div_chapter="1" lemma="θερμαίνω" postag="v--pnm---" head="103664121" relation="OBJ_CO"/>
+    <word id="103664123" form="σφόδρα" div_chapter="1" lemma="σφόδρα" postag="d--------" head="103664129" relation="ADV"/>
+    <word id="103664124" form="μικρᾶς" div_chapter="1" lemma="μικρός" postag="a-s---fg-" head="103664125" relation="ATR"/>
+    <word id="103664125" form="θερμασίας" div_chapter="1" lemma="θερμασία" postag="n-s---fg-" head="103664129" relation="SBJ" animacy="natphen" sense="hotness.n.01"/>
+    <word id="103664126" form="περί" div_chapter="1" lemma="περί" postag="r--------" head="103664129" relation="AuxP"/>
+    <word id="103664127" form="τινα" div_chapter="1" lemma="τις" postag="p-p---na-" head="103664128" relation="ATR"/>
+    <word id="103664128" form="μέρη" div_chapter="1" lemma="μέρος" postag="n-p---na-" head="103664126" relation="ADV" animacy="nonconc" sense="part.n.01"/>
+    <word id="103664129" form="γιγνομένης" div_chapter="1" lemma="γίγνομαι" postag="v-sppmfg-" head="103664122" relation="ADV"/>
+    <word id="103664130" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212264" id="20" document_id="0086-008" analysis="auto">
+    <word id="103664131" form="ἐπεγειρομένοις" div_chapter="1" lemma="ἐπεγείρω" postag="v-pppmmd-" head="1000189267" relation="ADV"/>
+    <word id="103664132" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="1000189267" relation="AuxY"/>
+    <word id="103664133" form="ταῦτα" div_chapter="1" lemma="οὗτος" postag="p-p---nn-" head="1000189267" relation="SBJ"/>
+    <word id="103664134" form="φανερὰ" div_chapter="1" lemma="φανερός" postag="a-p---nn-" head="1000189267" relation="PNOM"/>
+    <word id="103664135" form="τοῦτον" div_chapter="1" lemma="οὗτος" postag="p-s---ma-" head="103664138" relation="ATR"/>
+    <word id="103664136" form="ἔχοντα" div_chapter="1" lemma="ἔχω" postag="v-pppann-" head="1000189267" relation="ADV"/>
+    <word id="103664137" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103664138" relation="ATR"/>
+    <word id="103664138" form="τρόπον" div_chapter="1" lemma="τρόπος" postag="n-s---ma-" head="103664136" relation="ADV" animacy="nonconc" sense="manner.n.01"/>
+    <word id="103664139" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189267" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212265" id="21" document_id="0086-008" analysis="auto">
+    <word id="103664140" form="ὥστ’" div_chapter="1" lemma="ὥστε" postag="c--------" head="1000189268" relation="AuxY"/>
+    <word id="103664141" form="ἐπεὶ" div_chapter="1" lemma="ἐπεί" postag="c--------" head="1000189268" relation="AuxC"/>
+    <word id="103664142" form="μικραὶ" div_chapter="1" lemma="μικρός" postag="a-p---fn-" head="1000189268" relation="PNOM"/>
+    <word id="103664143" form="πάντων" div_chapter="1" lemma="πᾶς" postag="p-p---ng-" head="103664142" relation="ATR"/>
+    <word id="103664144" form="αἱ" div_chapter="1" lemma="ὁ" postag="l-p---fn-" head="103664145" relation="ATR"/>
+    <word id="103664145" form="ἀρχαί" div_chapter="1" lemma="ἀρχή" postag="n-p---fn-" head="1000189268" relation="SBJ" animacy="nonconc" sense="beginning.n.01"/>
+    <word id="103664146" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664147" form="δῆλον" div_chapter="1" lemma="δῆλος" postag="a-s---nn-" head="1000189268" relation="PNOM"/>
+    <word id="103664148" form="ὅτι" div_chapter="1" lemma="ὅτι" postag="c--------" head="1000189268" relation="AuxC"/>
+    <word id="103664149" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664152" relation="AuxY"/>
+    <word id="103664150" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---fg-" head="103664151" relation="ATR"/>
+    <word id="103664151" form="νόσων" div_chapter="1" lemma="νόσος" postag="n-p---fg-" head="103664152" relation="PNOM_CO" animacy="nonconc" sense="disease.n.01"/>
+    <word id="103664152" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664161" relation="COORD"/>
+    <word id="103664153" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664155" relation="ATR"/>
+    <word id="103664154" form="ἄλλων" div_chapter="1" lemma="ἄλλος" postag="p-p---ng-" head="103664155" relation="ATR"/>
+    <word id="103664155" form="παθημάτων" div_chapter="1" lemma="πάθημα" postag="n-p---ng-" head="103664152" relation="PNOM_CO" animacy="nonconc" sense="affection.n.01"/>
+    <word id="103664156" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664155" relation="ATR"/>
+    <word id="103664157" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664160" relation="AuxP"/>
+    <word id="103664158" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103664159" relation="ATR"/>
+    <word id="103664159" form="σώμασι" div_chapter="1" lemma="σῶμα" postag="n-p---nd-" head="103664157" relation="ADV" animacy="body" sense="body.n.01"/>
+    <word id="103664160" form="μελλόντων" div_chapter="1" lemma="μέλλω" postag="v-pppang-" head="103664155" relation="ATR"/>
+    <word id="103664161" form="γίνεσθαι" div_chapter="1" lemma="γίγνομαι" postag="v--pnm---" head="1000189268" relation="SBJ"/>
+    <word id="103664162" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189268" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212266" id="22" document_id="0086-008" analysis="auto">
+    <word id="103664163" form="φανερὸν" div_chapter="1" lemma="φανερός" postag="a-s---nn-" head="1000189269" relation="PNOM"/>
+    <word id="103664164" form="οὖν" div_chapter="1" lemma="οὖν" postag="g--------" head="1000189269" relation="AuxY"/>
+    <word id="103664165" form="ὅτι" div_chapter="1" lemma="ὅτι" postag="c--------" head="1000189269" relation="AuxC"/>
+    <word id="103664166" form="ταῦτα" div_chapter="1" lemma="οὗτος" postag="p-p---na-" head="103664171" relation="SBJ"/>
+    <word id="103664167" form="ἀναγκαῖον" div_chapter="1" lemma="ἀναγκαῖος" postag="a-s---nn-" head="1000189269" relation="PNOM"/>
+    <word id="103664168" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664171" relation="AuxP"/>
+    <word id="103664169" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103664170" relation="ATR"/>
+    <word id="103664170" form="ὕπνοις" div_chapter="1" lemma="ὕπνος" postag="n-p---md-" head="103664168" relation="ADV" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664171" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189269" relation="SBJ"/>
+    <word id="103664172" form="καταφανῆ" div_chapter="1" lemma="καταφανής" postag="a-p---na-" head="103664171" relation="PNOM"/>
+    <word id="103664173" form="μᾶλλον" div_chapter="1" lemma="μάλα" postag="d-------c" head="103664171" relation="ADV"/>
+    <word id="103664174" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103664173" relation="AuxC"/>
+    <word id="103664175" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="1000189269" relation="AuxP"/>
+    <word id="103664176" form="τῷ" div_chapter="1" lemma="ὁ" postag="l-s---nd-" head="103664177" relation="ATR"/>
+    <word id="103664177" form="ἐγρηγορέναι" div_chapter="1" lemma="ἐγείρω" postag="v--rna---" head="103664175" relation="ADV"/>
+    <word id="103664178" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189269" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+    <word id="1000189270" form="E" lemma="E" postag="z--------" head="103664174" relation="ADV" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212267" id="23" document_id="0086-008" analysis="auto">
+    <word id="103664179" form="ἀλλὰ" div_chapter="1" lemma="ἀλλά" postag="c--------" head="1000189271" relation="AuxY"/>
+    <word id="103664180" form="μὴν" div_chapter="1" lemma="μήν" postag="g--------" head="1000189271" relation="AuxZ"/>
+    <word id="103664181" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664182" relation="AuxZ"/>
+    <word id="103664182" form="ἔνιά" div_chapter="1" lemma="ἔνιοι" postag="a-p---na-" head="103664189" relation="SBJ"/>
+    <word id="103664183" form="γε" div_chapter="1" lemma="γε" postag="g--------" head="103664182" relation="AuxZ"/>
+    <word id="103664184" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664187" relation="ATR"/>
+    <word id="103664185" form="καθ’" div_chapter="1" lemma="κατά" postag="r--------" head="103664187" relation="AuxP"/>
+    <word id="103664186" form="ὕπνον" div_chapter="1" lemma="ὕπνος" postag="n-s---ma-" head="103664185" relation="ATR" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664187" form="φαντασμάτων" div_chapter="1" lemma="φάντασμα" postag="n-p---ng-" head="103664188" relation="ADV" animacy="nonconc" sense="display.n.03"/>
+    <word id="103664188" form="αἴτια" div_chapter="1" lemma="αἴτιος" postag="a-p---na-" head="103664189" relation="PNOM"/>
+    <word id="103664189" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189271" relation="SBJ"/>
+    <word id="103664190" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---fg-" head="103664193" relation="ATR"/>
+    <word id="103664191" form="οἰκείων" div_chapter="1" lemma="οἰκεῖος" postag="a-p---fg-" head="103664193" relation="ATR"/>
+    <word id="103664192" form="ἑκάστῳ" div_chapter="1" lemma="ἕκαστος" postag="p-s---md-" head="103664195" relation="ADV"/>
+    <word id="103664193" form="πράξεων" div_chapter="1" lemma="πρᾶξις" postag="n-p---fg-" head="103664188" relation="ADV" animacy="nonconc" sense="action.n.02"/>
+    <word id="103664194" form="οὐκ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664195" relation="AuxZ"/>
+    <word id="103664195" form="ἄλογον" div_chapter="1" lemma="ἄλογος" postag="a-s---nn-" head="1000189271" relation="PNOM"/>
+    <word id="103664196" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189271" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212268" id="24" document_id="0086-008" analysis="auto">
+    <word id="103664197" form="ὥσπερ" div_chapter="1" lemma="ὥσπερ" postag="c--------" head="1000189273" relation="AuxC"/>
+    <word id="103664198" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="1000189272" relation="AuxY"/>
+    <word id="103664199" form="μέλλοντες" div_chapter="1" lemma="μέλλω" postag="v-pppamn-" head="103664206" relation="ADV_CO"/>
+    <word id="103664200" form="πράττειν" div_chapter="1" lemma="πράσσω" postag="v--pna---" head="103664199" relation="OBJ"/>
+    <word id="103664201" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664206" relation="AuxY"/>
+    <word id="103664202" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664205" relation="AuxP"/>
+    <word id="103664203" form="ταῖς" div_chapter="1" lemma="ὁ" postag="l-p---fd-" head="103664204" relation="ATR"/>
+    <word id="103664204" form="πράξεσιν" div_chapter="1" lemma="πρᾶξις" postag="n-p---fd-" head="103664202" relation="PNOM" animacy="nonconc" sense="action.n.02"/>
+    <word id="103664205" form="ὄντες" div_chapter="1" lemma="εἰμί" postag="v-pppamn-" head="103664206" relation="ADV_CO"/>
+    <word id="103664206" form="ἢ" div_chapter="1" lemma="ἤ" postag="c--------" head="103664212" relation="COORD"/>
+    <word id="103664207" form="πεπραχότες" div_chapter="1" lemma="πράσσω" postag="v-prpamn-" head="103664206" relation="ADV_CO"/>
+    <word id="103664208" form="πολλάκις" div_chapter="1" lemma="πολλάκις" postag="d--------" head="103664207" relation="ADV"/>
+    <word id="103664209" form="εὐθυονειρίᾳ" div_chapter="1" lemma="εὐθυονειρία" postag="n-s---fd-" head="103664207" relation="ADV" animacy="nonconc"/>
+    <word id="103664210" form="τούτοις" div_chapter="1" lemma="οὗτος" postag="p-p---nd-" head="103664209" relation="ATR"/>
+    <word id="103664211" form="σύνεσμεν" div_chapter="1" lemma="σύνειμι" postag="v1ppia---" head="103664212" relation="ADV_CO"/>
+    <word id="103664212" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664197" relation="COORD"/>
+    <word id="103664213" form="πράττομεν" div_chapter="1" lemma="πράσσω" postag="v1ppia---" head="103664212" relation="ADV_CO"/>
+    <word id="103664214" form="(" div_chapter="1" lemma="(" postag="u--------" head="0" relation="AuxG"/>
+    <word id="103664215" form="αἴτιον" div_chapter="1" lemma="αἴτιος" postag="a-s---nn-" head="1000189272" relation="PNOM"/>
+    <word id="103664216" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="1000189272" relation="AuxY"/>
+    <word id="103664217" form="ὅτι" div_chapter="1" lemma="ὅτι" postag="c--------" head="1000189272" relation="AuxC"/>
+    <word id="103664218" form="προωδοποιημένη" div_chapter="1" lemma="προοδοποιέω" postag="v-srpmfn-" head="103664219" relation="PNOM"/>
+    <word id="103664219" form="τυγχάνει" div_chapter="1" lemma="τυγχάνω" postag="v3spia---" head="103664217" relation="SBJ"/>
+    <word id="103664220" form="ἡ" div_chapter="1" lemma="ὁ" postag="l-s---fn-" head="103664221" relation="ATR"/>
+    <word id="103664221" form="κίνησις" div_chapter="1" lemma="κίνησις" postag="n-s---fn-" head="103664219" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664222" form="ἀπὸ" div_chapter="1" lemma="ἀπό" postag="r--------" head="103664219" relation="AuxP"/>
+    <word id="103664223" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---fg-" head="103664226" relation="ATR"/>
+    <word id="103664224" form="μεθ’" div_chapter="1" lemma="μετά" postag="r--------" head="103664226" relation="AuxP"/>
+    <word id="103664225" form="ἡμέραν" div_chapter="1" lemma="ἡμέρα" postag="n-s---fa-" head="103664224" relation="ATR" animacy="time" sense="day.n.04"/>
+    <word id="103664226" form="ἀρχῶν" div_chapter="1" lemma="ἀρχή" postag="n-p---fg-" head="103664222" relation="ADV" animacy="nonconc" sense="principle.n.03"/>
+    <word id="103664227" form=")" div_chapter="1" lemma=")" postag="u--------" head="0" relation="AuxG"/>
+    <word id="103664228" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664229" form="οὕτω" div_chapter="1" lemma="οὕτως" postag="d--------" head="103664231" relation="ADV"/>
+    <word id="103664230" form="πάλιν" div_chapter="1" lemma="πάλιν" postag="d--------" head="1000189272" relation="ADV"/>
+    <word id="103664231" form="ἀναγκαῖον" div_chapter="1" lemma="ἀναγκαῖος" postag="a-s---nn-" head="1000189272" relation="PNOM"/>
+    <word id="103664232" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664236" relation="AuxZ"/>
+    <word id="103664233" form="τὰς" div_chapter="1" lemma="ὁ" postag="l-p---fa-" head="103664236" relation="ATR"/>
+    <word id="103664234" form="καθ’" div_chapter="1" lemma="κατά" postag="r--------" head="103664236" relation="AuxP"/>
+    <word id="103664235" form="ὕπνον" div_chapter="1" lemma="ὕπνος" postag="n-s---ma-" head="103664234" relation="ATR" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664236" form="κινήσεις" div_chapter="1" lemma="κίνησις" postag="n-p---fa-" head="103664239" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664237" form="πολλάκις" div_chapter="1" lemma="πολλάκις" postag="d--------" head="103664239" relation="ADV"/>
+    <word id="103664238" form="ἀρχὴν" div_chapter="1" lemma="ἀρχή" postag="n-s---fa-" head="103664239" relation="SBJ" animacy="nonconc" sense="beginning.n.01"/>
+    <word id="103664239" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="1000189272" relation="SBJ"/>
+    <word id="103664240" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---fg-" head="103664243" relation="ATR"/>
+    <word id="103664241" form="μεθ’" div_chapter="1" lemma="μετά" postag="r--------" head="103664243" relation="AuxP"/>
+    <word id="103664242" form="ἡμέραν" div_chapter="1" lemma="ἡμέρα" postag="n-s---fa-" head="103664241" relation="ATR" animacy="time" sense="day.n.04"/>
+    <word id="103664243" form="πράξεων" div_chapter="1" lemma="πρᾶξις" postag="n-p---fg-" head="103664238" relation="ATR" animacy="nonconc" sense="action.n.01"/>
+    <word id="103664244" form="διὰ" div_chapter="1" lemma="διά" postag="r--------" head="103664239" relation="AuxP"/>
+    <word id="103664245" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103664246" relation="ATR"/>
+    <word id="103664246" form="προωδοποιῆσθαι" div_chapter="1" lemma="προοδοποιέω" postag="v--rnm---" head="103664244" relation="ADV"/>
+    <word id="103664247" form="πάλιν" div_chapter="1" lemma="πάλιν" postag="d--------" head="103664246" relation="ADV"/>
+    <word id="103664248" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664251" relation="AuxY"/>
+    <word id="103664249" form="τούτων" div_chapter="1" lemma="οὗτος" postag="p-p---fg-" head="103664251" relation="ATR"/>
+    <word id="103664250" form="τὴν" div_chapter="1" lemma="ὁ" postag="l-s---fa-" head="103664251" relation="ATR"/>
+    <word id="103664251" form="διάνοιαν" div_chapter="1" lemma="διάνοια" postag="n-s---fa-" head="103664246" relation="OBJ" animacy="nonconc" sense="mind.n.01"/>
+    <word id="103664252" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664246" relation="AuxP"/>
+    <word id="103664253" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103664254" relation="ATR"/>
+    <word id="103664254" form="φαντάσμασι" div_chapter="1" lemma="φάντασμα" postag="n-p---nd-" head="103664252" relation="ADV" animacy="nonconc" sense="image.n.01"/>
+    <word id="103664255" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---nd-" head="103664254" relation="ATR"/>
+    <word id="103664256" form="νυκτερινοῖς" div_chapter="1" lemma="νυκτερινός" postag="a-p---nd-" head="103664254" relation="ATR"/>
+    <word id="103664257" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189272" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+    <word id="1000189273" form="E" lemma="E" postag="z--------" head="1000189272" relation="UNLINKED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212269" id="25" document_id="0086-008" analysis="auto">
+    <word id="103664258" form="οὕτω" div_chapter="1" lemma="οὕτως" postag="d--------" head="103664261" relation="ADV"/>
+    <word id="103664259" form="μὲν" div_chapter="1" lemma="μέν" postag="g--------" head="103664261" relation="AuxY"/>
+    <word id="103664260" form="οὖν" div_chapter="1" lemma="οὖν" postag="g--------" head="103664261" relation="AuxY"/>
+    <word id="103664261" form="ἐνδέχεται" div_chapter="1" lemma="ἐνδέχομαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664262" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664263" relation="ATR"/>
+    <word id="103664263" form="ἐνυπνίων" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664264" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664264" form="ἔνια" div_chapter="1" lemma="ἔνιοι" postag="a-p---na-" head="103664267" relation="SBJ_CO"/>
+    <word id="103664265" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664267" relation="AuxY"/>
+    <word id="103664266" form="σημεῖα" div_chapter="1" lemma="σημεῖον" postag="n-p---na-" head="103664267" relation="SBJ_CO" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664267" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664269" relation="COORD"/>
+    <word id="103664268" form="αἴτια" div_chapter="1" lemma="αἴτιος" postag="a-p---na-" head="103664267" relation="SBJ_CO"/>
+    <word id="103664269" form="εἶναι" div_chapter="1" lemma="εἰμί" postag="v--pna---" head="103664261" relation="SBJ"/>
+    <word id="103664270" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212270" id="26" document_id="0086-008" analysis="auto">
+    <word id="103664271" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---nn-" head="103664273" relation="ATR"/>
+    <word id="103664272" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103664278" relation="AuxY"/>
+    <word id="103664273" form="πολλὰ" div_chapter="1" lemma="πολύς" postag="a-p---nn-" head="103664275" relation="SBJ"/>
+    <word id="103664274" form="συμπτώμασιν" div_chapter="1" lemma="σύμπτωμα" postag="n-p---nd-" head="103664275" relation="ADV" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103664275" form="ἔοικε" div_chapter="1" lemma="ἔοικα" postag="v3sria---" head="103664278" relation="PRED_CO"/>
+    <word id="103664276" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664277" form="μάλιστα" div_chapter="1" lemma="μάλα" postag="d-------s" head="1000189274" relation="ADV"/>
+    <word id="103664278" form="δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664279" form="τά" div_chapter="1" lemma="ὁ" postag="l-p---nn-" head="103664281" relation="ATR"/>
+    <word id="103664280" form="τε" div_chapter="1" lemma="τε" postag="c--------" head="103664281" relation="AuxY"/>
+    <word id="103664281" form="ὑπερβατὰ" div_chapter="1" lemma="ὑπερβατός" postag="a-p---nn-" head="1000189274" relation="SBJ"/>
+    <word id="103664282" form="πάντα" div_chapter="1" lemma="πᾶς" postag="p-p---nn-" head="103664283" relation="ATR_CO"/>
+    <word id="103664283" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664281" relation="COORD"/>
+    <word id="103664284" form="ὧν" div_chapter="1" lemma="ὅς" postag="p-p---ng-" head="103664289" relation="ATR"/>
+    <word id="103664285" form="μὴ" div_chapter="1" lemma="μή" postag="d--------" head="103664287" relation="AuxZ"/>
+    <word id="103664286" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664297" relation="AuxP"/>
+    <word id="103664287" form="αὐτοῖς" div_chapter="1" lemma="αὐτός" postag="p-p---nd-" head="103664286" relation="ADV"/>
+    <word id="103664288" form="ἡ" div_chapter="1" lemma="ὁ" postag="l-s---fn-" head="103664289" relation="ATR"/>
+    <word id="103664289" form="ἀρχὴ" div_chapter="1" lemma="ἀρχή" postag="n-s---fn-" head="103664297" relation="SBJ" animacy="nonconc" sense="beginning.n.01"/>
+    <word id="103664290" form="ἀλλὰ" div_chapter="1" lemma="ἀλλά" postag="c--------" head="103664291" relation="AuxY"/>
+    <word id="103664291" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103664287" relation="AuxP"/>
+    <word id="103664292" form="ναυμαχίας" div_chapter="1" lemma="ναυμαχία" postag="n-s---fg-" head="103664293" relation="ADV_CO" animacy="nonconc" sense="battle.n.01"/>
+    <word id="103664293" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664291" relation="COORD"/>
+    <word id="103664294" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664296" relation="ATR"/>
+    <word id="103664295" form="πόρρω" div_chapter="1" lemma="πρόσω" postag="d--------" head="103664296" relation="ATR"/>
+    <word id="103664296" form="συμβαινόντων" div_chapter="1" lemma="συμβαίνω" postag="v-pppang-" head="103664293" relation="ADV_CO"/>
+    <word id="103664297" form="ἐστίν" div_chapter="1" lemma="εἰμί" postag="v3spia---" head="103664283" relation="ATR_CO"/>
+    <word id="103664298" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189274" form="E" lemma="E" postag="z--------" head="103664278" relation="PRED_CO" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212271" id="27" document_id="0086-008" analysis="auto">
+    <word id="103664299" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103664305" relation="AuxP"/>
+    <word id="103664300" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664305" relation="AuxY"/>
+    <word id="103664301" form="τούτων" div_chapter="1" lemma="οὗτος" postag="p-p---ng-" head="103664299" relation="ADV"/>
+    <word id="103664302" form="τὸν" div_chapter="1" lemma="ὁ" postag="l-s---ma-" head="103664304" relation="ATR"/>
+    <word id="103664303" form="αὐτὸν" div_chapter="1" lemma="αὐτός" postag="p-s---ma-" head="103664304" relation="ATR"/>
+    <word id="103664304" form="τρόπον" div_chapter="1" lemma="τρόπος" postag="n-s---ma-" head="103664305" relation="ADV" animacy="nonconc" sense="manner.n.01"/>
+    <word id="103664305" form="ἔχειν" div_chapter="1" lemma="ἔχω" postag="v--pna---" head="1000189275" relation="SBJ"/>
+    <word id="103664306" form="εἰκὸς" div_chapter="1" lemma="ἔοικα" postag="v-srpann-" head="1000189275" relation="PNOM"/>
+    <word id="103664307" form="οἷον" div_chapter="1" lemma="οἷος" postag="p-s---na-" head="1000189275" relation="AuxC"/>
+    <word id="103664308" form="ὅταν" div_chapter="1" lemma="ὅταν" postag="c--------" head="1000189275" relation="AuxC"/>
+    <word id="103664309" form="μεμνημένῳ" div_chapter="1" lemma="μιμνῄσκω" postag="v-srpmmd-" head="103664313" relation="ADV"/>
+    <word id="103664310" form="τινὶ" div_chapter="1" lemma="τις" postag="p-s---cd-" head="103664313" relation="OBJ"/>
+    <word id="103664311" form="περί" div_chapter="1" lemma="περί" postag="r--------" head="103664315" relation="AuxP"/>
+    <word id="103664312" form="τινος" div_chapter="1" lemma="τις" postag="p-s---ng-" head="103664311" relation="ADV"/>
+    <word id="103664313" form="τύχῃ" div_chapter="1" lemma="τυγχάνω" postag="v3sasa---" head="103664308" relation="ADV"/>
+    <word id="103664314" form="τοῦτο" div_chapter="1" lemma="οὗτος" postag="p-s---nn-" head="103664313" relation="SBJ"/>
+    <word id="103664315" form="γινόμενον" div_chapter="1" lemma="γίγνομαι" postag="v-sppmnn-" head="103664313" relation="PNOM"/>
+    <word id="103664316" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189275" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212272" id="28" document_id="0086-008" analysis="auto">
+    <word id="103664317" form="τί" div_chapter="1" lemma="τίς" postag="p-s---na-" head="103664319" relation="ADV"/>
+    <word id="103664318" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664319" relation="AuxY"/>
+    <word id="103664319" form="κωλύει" div_chapter="1" lemma="κωλύω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664320" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664323" relation="AuxZ"/>
+    <word id="103664321" form="ἐν" div_chapter="1" lemma="ἐν" postag="r--------" head="103664319" relation="AuxP"/>
+    <word id="103664322" form="τοῖς" div_chapter="1" lemma="ὁ" postag="l-p---md-" head="103664323" relation="ATR"/>
+    <word id="103664323" form="ὕπνοις" div_chapter="1" lemma="ὕπνος" postag="n-p---md-" head="103664321" relation="ADV" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664324" form="οὕτως" div_chapter="1" lemma="οὕτως" postag="d--------" head="103664319" relation="ADV"/>
+    <word id="103664325" form=";" div_chapter="1" lemma=";" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212273" id="29" document_id="0086-008" analysis="auto">
+    <word id="103664326" form="μᾶλλον" div_chapter="1" lemma="μάλα" postag="d-------c" head="1000189276" relation="ADV"/>
+    <word id="103664327" form="δ’" div_chapter="1" lemma="δέ" postag="c--------" head="1000189276" relation="AuxY"/>
+    <word id="103664328" form="εἰκὸς" div_chapter="1" lemma="ἔοικα" postag="v-srpann-" head="1000189276" relation="PNOM"/>
+    <word id="103664329" form="πολλὰ" div_chapter="1" lemma="πολύς" postag="a-p---na-" head="103664330" relation="ATR"/>
+    <word id="103664330" form="τοιαῦτα" div_chapter="1" lemma="τοιοῦτος" postag="p-p---na-" head="103664331" relation="OBJ"/>
+    <word id="103664331" form="συμβαίνειν" div_chapter="1" lemma="συμβαίνω" postag="v--pna---" head="1000189276" relation="SBJ"/>
+    <word id="103664332" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189276" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212274" id="30" document_id="0086-008" analysis="auto">
+    <word id="103664333" form="ὥσπερ" div_chapter="1" lemma="ὥσπερ" postag="c--------" head="1000189277" relation="AuxC"/>
+    <word id="103664334" form="οὖν" div_chapter="1" lemma="οὖν" postag="g--------" head="1000189277" relation="AuxY"/>
+    <word id="103664335" form="οὐ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664338" relation="AuxZ"/>
+    <word id="103664336" form="-δὲ" div_chapter="1" lemma="δέ" postag="c--------" head="103664335" relation="MWE"/>
+    <word id="103664337" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---nn-" head="103664338" relation="ATR"/>
+    <word id="103664338" form="μνησθῆναι" div_chapter="1" lemma="μιμνῄσκω" postag="v--anp---" head="1000189277" relation="SBJ"/>
+    <word id="103664339" form="περὶ" div_chapter="1" lemma="περί" postag="r--------" head="103664338" relation="AuxP"/>
+    <word id="103664340" form="τοῦδε" div_chapter="1" lemma="ὅδε" postag="p-s---ng-" head="103664339" relation="ADV"/>
+    <word id="103664341" form="σημεῖον" div_chapter="1" lemma="σημεῖον" postag="n-s---nn-" head="1000189277" relation="SBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664342" form="οὐ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664344" relation="AuxZ"/>
+    <word id="103664343" form="-δ’" div_chapter="1" lemma="δέ" postag="c--------" head="103664344" relation="AuxY"/>
+    <word id="103664344" form="αἴτιον" div_chapter="1" lemma="αἴτιος" postag="a-s---nn-" head="1000189277" relation="PNOM"/>
+    <word id="103664345" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103664346" relation="ATR"/>
+    <word id="103664346" form="παραγενέσθαι" div_chapter="1" lemma="παραγίγνομαι" postag="v--anm---" head="103664344" relation="ADV"/>
+    <word id="103664347" form="αὐτόν" div_chapter="1" lemma="αὐτός" postag="p-s---ma-" head="103664346" relation="OBJ"/>
+    <word id="103664348" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664349" form="οὕτως" div_chapter="1" lemma="οὕτως" postag="d--------" head="1000189277" relation="ADV"/>
+    <word id="103664350" form="οὐ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664352" relation="AuxZ"/>
+    <word id="103664351" form="-δ’" div_chapter="1" lemma="δέ" postag="c--------" head="103664350" relation="MWE"/>
+    <word id="103664352" form="ἐκεῖ" div_chapter="1" lemma="ἐκεῖ" postag="d--------" head="1000189277" relation="ADV"/>
+    <word id="103664353" form="τοῦ" div_chapter="1" lemma="ὁ" postag="l-s---ng-" head="103664354" relation="ATR"/>
+    <word id="103664354" form="ἀποβῆναι" div_chapter="1" lemma="ἀποβαίνω" postag="v--ana---" head="1000189277" relation="SBJ"/>
+    <word id="103664355" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103664356" relation="ATR"/>
+    <word id="103664356" form="ἐνύπνιον" div_chapter="1" lemma="ἐνύπνιον" postag="n-s---na-" head="103664354" relation="OBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664357" form="τῷ" div_chapter="1" lemma="ὁ" postag="l-s---md-" head="103664358" relation="ATR"/>
+    <word id="103664358" form="ἰδόντι" div_chapter="1" lemma="ὁράω" postag="v-sapamd-" head="103664354" relation="OBJ"/>
+    <word id="103664359" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664361" relation="AuxZ"/>
+    <word id="103664360" form="-τε" div_chapter="1" lemma="τε" postag="c--------" head="103664363" relation="AuxY"/>
+    <word id="103664361" form="σημεῖον" div_chapter="1" lemma="σημεῖον" postag="n-s---nn-" head="103664366" relation="SBJ_CO" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664362" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664364" relation="AuxZ"/>
+    <word id="103664363" form="-τ’" div_chapter="1" lemma="τε" postag="c--------" head="1000189277" relation="COORD"/>
+    <word id="103664364" form="αἴτιον" div_chapter="1" lemma="αἴτιος" postag="a-s---nn-" head="103664363" relation="SBJ_CO"/>
+    <word id="103664365" form="," div_chapter="1" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664366" form="ἀλλὰ" div_chapter="1" lemma="ἀλλά" postag="c--------" head="103664363" relation="COORD"/>
+    <word id="103664367" form="σύμπτωμα" div_chapter="1" lemma="σύμπτωμα" postag="n-s---nn-" head="103664366" relation="SBJ_CO" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103664368" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189277" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="1"/>
+  </sentence>
+  <sentence struct_id="212275" id="31" document_id="0086-008" analysis="auto">
+    <word id="103664369" form="διὸ" div_chapter="1" lemma="διό" postag="d--------" head="103664375" relation="ADV"/>
+    <word id="103664370" form="καὶ" div_chapter="1" lemma="καί" postag="c--------" head="103664375" relation="AuxZ"/>
+    <word id="103664371" form="πολλὰ" div_chapter="1" lemma="πολύς" postag="a-p---nn-" head="103664375" relation="SBJ"/>
+    <word id="103664372" form="τῶν" div_chapter="1" lemma="ὁ" postag="l-p---ng-" head="103664373" relation="ATR"/>
+    <word id="103664373" form="ἐνυπνίων" div_chapter="1" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664371" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664374" form="οὐκ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664375" relation="AuxZ"/>
+    <word id="103664375" form="ἀποβαίνει" div_chapter="1" lemma="ἀποβαίνω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664376" form="·" div_chapter="1" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212276" id="32" document_id="0086-008" analysis="auto">
+    <word id="103664377" form="τὰ" div_chapter="1" lemma="ὁ" postag="l-p---nn-" head="103664379" relation="ATR"/>
+    <word id="103664378" form="γὰρ" div_chapter="1" lemma="γάρ" postag="g--------" head="103664389" relation="AuxY"/>
+    <word id="103664379" form="συμπτώματα" div_chapter="1" lemma="σύμπτωμα" postag="n-p---nn-" head="103664389" relation="SBJ" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103664380" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664382" relation="AuxZ"/>
+    <word id="103664381" form="-τ’" div_chapter="1" lemma="τε" postag="c--------" head="103664382" relation="AuxY"/>
+    <word id="103664382" form="ἀεὶ" div_chapter="1" lemma="ἀεί" postag="d--------" head="103664389" relation="ADV"/>
+    <word id="103664383" form="οὔ" div_chapter="1" lemma="οὐ" postag="d--------" head="103664388" relation="AuxZ"/>
+    <word id="103664384" form="-θ’" div_chapter="1" lemma="τε" postag="c--------" head="103664385" relation="AuxY"/>
+    <word id="103664385" form="ὡς" div_chapter="1" lemma="ὡς" postag="c--------" head="103664382" relation="AuxC"/>
+    <word id="103664386" form="ἐπὶ" div_chapter="1" lemma="ἐπί" postag="r--------" head="103664389" relation="AuxP"/>
+    <word id="103664387" form="τὸ" div_chapter="1" lemma="ὁ" postag="l-s---na-" head="103664388" relation="ATR"/>
+    <word id="103664388" form="πολὺ" div_chapter="1" lemma="πολύς" postag="a-s---na-" head="103664386" relation="ADV"/>
+    <word id="103664389" form="γίνεται" div_chapter="1" lemma="γίγνομαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664390" form="." div_chapter="1" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212277" id="33" document_id="0086-008" analysis="auto">
+    <word id="103664391" form="ὅλως" div_chapter="2" lemma="ὅλος" postag="d--------" head="103664398" relation="ADV"/>
+    <word id="103664392" form="δ’" div_chapter="2" lemma="δέ" postag="c--------" head="103664410" relation="AuxY"/>
+    <word id="103664393" form="ἐπεὶ" div_chapter="2" lemma="ἐπεί" postag="c--------" head="103664405" relation="AuxC"/>
+    <word id="103664394" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664398" relation="AuxZ"/>
+    <word id="103664395" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664397" relation="ATR"/>
+    <word id="103664396" form="ἄλλων" div_chapter="2" lemma="ἄλλος" postag="p-p---ng-" head="103664397" relation="ATR"/>
+    <word id="103664397" form="ζῴων" div_chapter="2" lemma="ζῷον" postag="n-p---ng-" head="103664399" relation="ATR" animacy="animal" sense="animal.n.01"/>
+    <word id="103664398" form="ὀνειρώττει" div_chapter="2" lemma="ὀνειρώσσω" postag="v3spia---" head="103664393" relation="ADV"/>
+    <word id="103664399" form="τινά" div_chapter="2" lemma="τις" postag="p-p---na-" head="103664398" relation="OBJ"/>
+    <word id="103664400" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664401" form="θεόπεμπτα" div_chapter="2" lemma="θεόπεμπτος" postag="a-p---nn-" head="103664405" relation="PNOM"/>
+    <word id="103664402" form="μὲν" div_chapter="2" lemma="μέν" postag="g--------" head="103664410" relation="AuxY"/>
+    <word id="103664403" form="οὐκ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664405" relation="AuxZ"/>
+    <word id="103664404" form="ἂν" div_chapter="2" lemma="ἄν" postag="g--------" head="103664410" relation="AuxY"/>
+    <word id="103664405" form="εἴη" div_chapter="2" lemma="εἰμί" postag="v3spoa---" head="103664410" relation="PRED_CO"/>
+    <word id="103664406" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---nn-" head="103664407" relation="ATR"/>
+    <word id="103664407" form="ἐνύπνια" div_chapter="2" lemma="ἐνύπνιον" postag="n-p---nn-" head="103664405" relation="SBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664408" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664409" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664411" relation="AuxZ"/>
+    <word id="103664410" form="-δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664411" form="γέγονε" div_chapter="2" lemma="γίγνομαι" postag="v3sria---" head="103664410" relation="PRED_CO"/>
+    <word id="103664412" form="τούτου" div_chapter="2" lemma="οὗτος" postag="p-s---ng-" head="103664413" relation="ADV"/>
+    <word id="103664413" form="χάριν" div_chapter="2" lemma="χάριν" postag="r--------" head="103664411" relation="AuxP"/>
+    <word id="103664414" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664415" form="δαιμόνια" div_chapter="2" lemma="δαιμόνιον" postag="n-p---nn-" head="1000189278" relation="SBJ" animacy="human" sense="deity.n.01"/>
+    <word id="103664416" form="μέντοι" div_chapter="2" lemma="μέντοι" postag="g--------" head="1000189278" relation="AuxY"/>
+    <word id="103664417" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189278" form="E" lemma="E" postag="z--------" head="103664405" relation="CO" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212278" id="34" document_id="0086-008" analysis="auto">
+    <word id="103664418" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103664420" relation="ATR"/>
+    <word id="103664419" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="1000189279" relation="AuxY"/>
+    <word id="103664420" form="φύσις" div_chapter="2" lemma="φύσις" postag="n-s---fn-" head="1000189279" relation="SBJ" animacy="nonconc" sense="nature.n.01"/>
+    <word id="103664421" form="δαιμονία" div_chapter="2" lemma="δαιμόνιος" postag="a-s---fn-" head="103664423" relation="PNOM_CO"/>
+    <word id="103664422" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664423" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="1000189279" relation="COORD"/>
+    <word id="103664424" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664425" relation="AuxZ"/>
+    <word id="103664425" form="θεία" div_chapter="2" lemma="θεῖος" postag="a-s---fn-" head="103664423" relation="PNOM_CO"/>
+    <word id="103664426" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189279" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212279" id="35" document_id="0086-008" analysis="auto">
+    <word id="103664427" form="σημεῖον" div_chapter="2" lemma="σημεῖον" postag="n-s---nn-" head="1000189280" relation="SBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664428" form="δέ" div_chapter="2" lemma="δέ" postag="c--------" head="1000189280" relation="AuxY"/>
+    <word id="103664429" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189280" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212280" id="36" document_id="0086-008" analysis="auto">
+    <word id="103664430" form="πάνυ" div_chapter="2" lemma="πάνυ" postag="d--------" head="103664432" relation="ADV"/>
+    <word id="103664431" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664444" relation="AuxY"/>
+    <word id="103664432" form="εὐτελεῖς" div_chapter="2" lemma="εὐτελής" postag="a-p---mn-" head="103664433" relation="ATR"/>
+    <word id="103664433" form="ἄνθρωποι" div_chapter="2" lemma="ἄνθρωπος" postag="n-p---mn-" head="103664435" relation="SBJ" animacy="human" sense="man.n.01"/>
+    <word id="103664434" form="προορατικοί" div_chapter="2" lemma="προορατικός" postag="a-p---mn-" head="103664436" relation="PNOM_CO"/>
+    <word id="103664435" form="εἰσι" div_chapter="2" lemma="εἰμί" postag="v3ppia---" head="103664444" relation="PRED_CO"/>
+    <word id="103664436" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664435" relation="COORD"/>
+    <word id="103664437" form="εὐθυόνειροι" div_chapter="2" lemma="εὐθυόνειρος" postag="a-p---mn-" head="103664436" relation="PNOM_CO"/>
+    <word id="103664438" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664439" form="ὡς" div_chapter="2" lemma="ὡς" postag="c--------" head="103664442" relation="AuxZ"/>
+    <word id="103664440" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664442" relation="AuxZ"/>
+    <word id="103664441" form="θεοῦ" div_chapter="2" lemma="θεός" postag="n-s---mg-" head="103664442" relation="SBJ" animacy="human" sense="deity.n.01"/>
+    <word id="103664442" form="πέμποντος" div_chapter="2" lemma="πέμπω" postag="v-sppamg-" head="103664458" relation="ADV"/>
+    <word id="103664443" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664444" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664445" form="ὅσων" div_chapter="2" lemma="ὅσος" postag="p-p---mg-" head="103664442" relation="SBJ"/>
+    <word id="103664446" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664458" relation="AuxC"/>
+    <word id="103664447" form="ἂν" div_chapter="2" lemma="ἄν" postag="g--------" head="1000189281" relation="AuxY"/>
+    <word id="103664448" form="εἰ" div_chapter="2" lemma="εἰ" postag="c--------" head="1000189281" relation="AuxC"/>
+    <word id="103664449" form="λάλος" div_chapter="2" lemma="λάλος" postag="a-s---fn-" head="103664453" relation="PNOM_CO"/>
+    <word id="103664450" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103664451" relation="ATR"/>
+    <word id="103664451" form="φύσις" div_chapter="2" lemma="φύσις" postag="n-s---fn-" head="103664452" relation="SBJ" animacy="nonconc" sense="nature.n.01"/>
+    <word id="103664452" form="ἐστὶ" div_chapter="2" lemma="εἰμί" postag="v3spia---" head="103664448" relation="ADV"/>
+    <word id="103664453" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664452" relation="COORD"/>
+    <word id="103664454" form="μελαγχολική" div_chapter="2" lemma="μελαγχολικός" postag="a-s---fn-" head="103664453" relation="PNOM_CO"/>
+    <word id="103664455" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664456" form="παντοδαπὰς" div_chapter="2" lemma="παντοδαπός" postag="a-p---fa-" head="103664457" relation="ATR"/>
+    <word id="103664457" form="ὄψεις" div_chapter="2" lemma="ὄψις" postag="n-p---fa-" head="103664458" relation="OBJ" animacy="nonconc" sense="sight.n.01"/>
+    <word id="103664458" form="ὁρῶσιν" div_chapter="2" lemma="ὁράω" postag="v3ppia---" head="103664444" relation="PRED_CO"/>
+    <word id="103664459" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189281" form="E" lemma="E" postag="z--------" head="103664446" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212281" id="37" document_id="0086-008" analysis="auto">
+    <word id="103664460" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664467" relation="AuxP"/>
+    <word id="103664461" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664467" relation="AuxY"/>
+    <word id="103664462" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664466" relation="ATR"/>
+    <word id="103664463" form="πολλὰ" div_chapter="2" lemma="πολύς" postag="a-p---na-" head="103664464" relation="ADV_CO"/>
+    <word id="103664464" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664466" relation="COORD"/>
+    <word id="103664465" form="παντοδαπὰ" div_chapter="2" lemma="παντοδαπός" postag="a-p---na-" head="103664464" relation="ADV_CO"/>
+    <word id="103664466" form="κινεῖσθαι" div_chapter="2" lemma="κινέω" postag="v--pnm---" head="103664460" relation="ADV"/>
+    <word id="103664467" form="ἐπιτυγχάνουσιν" div_chapter="2" lemma="ἐπιτυγχάνω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664468" form="ὁμοίοις" div_chapter="2" lemma="ὅμοιος" postag="a-p---nd-" head="103664469" relation="ATR"/>
+    <word id="103664469" form="θεωρήμασιν" div_chapter="2" lemma="θεώρημα" postag="n-p---nd-" head="103664467" relation="ADV" animacy="nonconc" sense="theorem.n.01"/>
+    <word id="103664470" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664471" form="ἐπιτυχεῖς" div_chapter="2" lemma="ἐπιτυχής" postag="a-p---mn-" head="103664472" relation="PNOM"/>
+    <word id="103664472" form="ὄντες" div_chapter="2" lemma="εἰμί" postag="v-pppamn-" head="103664467" relation="ADV"/>
+    <word id="103664473" form="ἐν" div_chapter="2" lemma="ἐν" postag="r--------" head="103664472" relation="AuxP"/>
+    <word id="103664474" form="τούτοις" div_chapter="2" lemma="οὗτος" postag="p-p---nd-" head="103664473" relation="ADV"/>
+    <word id="103664475" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664472" relation="AuxC"/>
+    <word id="103664476" form="ἔνιοι" div_chapter="2" lemma="ἔνιοι" postag="a-p---mn-" head="1000189282" relation="SBJ"/>
+    <word id="103664477" form="ἄρτια" div_chapter="2" lemma="ἄρτιος" postag="a-p---na-" head="103664478" relation="OBJ"/>
+    <word id="103664478" form="μερίζοντες" div_chapter="2" lemma="μερίζω" postag="v-pppamn-" head="1000189282" relation="ADV"/>
+    <word id="103664479" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189282" form="E" lemma="E" postag="z--------" head="103664475" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212282" id="38" document_id="0086-008" analysis="auto">
+    <word id="103664480" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664490" relation="AuxC"/>
+    <word id="103664481" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664492" relation="AuxY"/>
+    <word id="103664482" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664483" relation="AuxZ"/>
+    <word id="103664483" form="λέγεται" div_chapter="2" lemma="λέγω" postag="v3spim---" head="103664480" relation="ADV"/>
+    <word id="103664484" form="ἂν" div_chapter="2" lemma="ἐάν" postag="c--------" head="103664483" relation="AuxC"/>
+    <word id="103664485" form="πολλὰ" div_chapter="2" lemma="πολύς" postag="a-p---na-" head="103664486" relation="OBJ"/>
+    <word id="103664486" form="βάλλῃς" div_chapter="2" lemma="βάλλω" postag="v2spsa---" head="103664484" relation="ADV"/>
+    <word id="103664487" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664488" form="ἄλλοτ’" div_chapter="2" lemma="ἄλλοτε" postag="d--------" head="103664490" relation="ADV"/>
+    <word id="103664489" form="ἀλλοῖον" div_chapter="2" lemma="ἀλλοῖος" postag="a-s---na-" head="103664490" relation="OCOMP"/>
+    <word id="103664490" form="βαλεῖς" div_chapter="2" lemma="βάλλω" postag="v2sfia---" head="103664492" relation="PRED_CO"/>
+    <word id="103664491" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664492" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664493" form="ἐπὶ" div_chapter="2" lemma="ἐπί" postag="r--------" head="103664496" relation="AuxP"/>
+    <word id="103664494" form="τούτων" div_chapter="2" lemma="οὗτος" postag="p-p---ng-" head="103664493" relation="ADV"/>
+    <word id="103664495" form="τοῦτο" div_chapter="2" lemma="οὗτος" postag="p-s---nn-" head="103664496" relation="SBJ"/>
+    <word id="103664496" form="συμβαίνει" div_chapter="2" lemma="συμβαίνω" postag="v3spia---" head="103664492" relation="PRED_CO"/>
+    <word id="103664497" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212283" id="39" document_id="0086-008" analysis="auto">
+    <word id="103664498" form="ὅτι" div_chapter="2" lemma="ὅτι" postag="c--------" head="1000189283" relation="AuxC"/>
+    <word id="103664499" form="δ’" div_chapter="2" lemma="δέ" postag="c--------" head="1000189283" relation="AuxY"/>
+    <word id="103664500" form="οὐκ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664501" relation="AuxZ"/>
+    <word id="103664501" form="ἀποβαίνει" div_chapter="2" lemma="ἀποβαίνω" postag="v3spia---" head="103664498" relation="ADV"/>
+    <word id="103664502" form="πολλὰ" div_chapter="2" lemma="πολύς" postag="a-p---nn-" head="103664501" relation="SBJ"/>
+    <word id="103664503" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664504" relation="ATR"/>
+    <word id="103664504" form="ἐνυπνίων" div_chapter="2" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664502" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664505" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664506" form="οὐδὲν" div_chapter="2" lemma="οὐδείς" postag="p-s---nn-" head="1000189283" relation="SBJ"/>
+    <word id="103664507" form="ἄτοπον" div_chapter="2" lemma="ἄτοπος" postag="a-s---nn-" head="1000189283" relation="PNOM"/>
+    <word id="103664508" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189283" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212284" id="40" document_id="0086-008" analysis="auto">
+    <word id="103664509" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664516" relation="AuxZ"/>
+    <word id="103664510" form="-δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664509" relation="MWE"/>
+    <word id="103664511" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="1000189284" relation="AuxY"/>
+    <word id="103664512" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664516" relation="ATR"/>
+    <word id="103664513" form="ἐν" div_chapter="2" lemma="ἐν" postag="r--------" head="103664516" relation="AuxP"/>
+    <word id="103664514" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---nd-" head="103664515" relation="ATR"/>
+    <word id="103664515" form="σώμασι" div_chapter="2" lemma="σῶμα" postag="n-p---nd-" head="103664513" relation="ATR" animacy="body" sense="body.n.01"/>
+    <word id="103664516" form="σημείων" div_chapter="2" lemma="σημεῖον" postag="n-p---ng-" head="103664517" relation="OBJ_CO" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664517" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="1000189284" relation="COORD"/>
+    <word id="103664518" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664519" relation="ATR"/>
+    <word id="103664519" form="οὐρανίων" div_chapter="2" lemma="οὐράνιος" postag="a-p---ng-" head="103664517" relation="OBJ_CO"/>
+    <word id="103664520" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664521" form="οἷον" div_chapter="2" lemma="οἷος" postag="p-s---na-" head="1000189284" relation="AuxC"/>
+    <word id="103664522" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---nn-" head="103664525" relation="SBJ_CO"/>
+    <word id="103664523" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664524" relation="ATR"/>
+    <word id="103664524" form="ὑδάτων" div_chapter="2" lemma="ὕδωρ" postag="n-p---ng-" head="103664522" relation="ATR" animacy="natobj" sense="water.n.01"/>
+    <word id="103664525" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="1000189284" relation="COORD"/>
+    <word id="103664526" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---nn-" head="103664525" relation="SBJ_CO"/>
+    <word id="103664527" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664528" relation="ATR"/>
+    <word id="103664528" form="πνευμάτων" div_chapter="2" lemma="πνεῦμα" postag="n-p---ng-" head="103664526" relation="ATR" animacy="human" sense="wind.n.01"/>
+    <word id="103664529" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189284" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212285" id="41" document_id="0086-008" analysis="auto">
+    <word id="103664530" form="ἂν" div_chapter="2" lemma="ἐάν" postag="c--------" head="103664546" relation="AuxC"/>
+    <word id="103664531" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664546" relation="AuxY"/>
+    <word id="103664532" form="ἄλλη" div_chapter="2" lemma="ἄλλος" postag="p-s---fn-" head="103664536" relation="ATR"/>
+    <word id="103664533" form="κυριωτέρα" div_chapter="2" lemma="κύριος" postag="a-s---fnc" head="103664536" relation="ATR"/>
+    <word id="103664534" form="ταύτης" div_chapter="2" lemma="οὗτος" postag="p-s---fg-" head="103664533" relation="ADV"/>
+    <word id="103664535" form="συμβῇ" div_chapter="2" lemma="συμβαίνω" postag="v3sasa---" head="103664530" relation="ADV"/>
+    <word id="103664536" form="κίνησις" div_chapter="2" lemma="κίνησις" postag="n-s---fn-" head="103664535" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664537" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664538" form="ἀφ’" div_chapter="2" lemma="ἀπό" postag="r--------" head="103664541" relation="AuxP"/>
+    <word id="103664539" form="ἧς" div_chapter="2" lemma="ὅς" postag="p-s---fg-" head="103664538" relation="ADV"/>
+    <word id="103664540" form="μελλούσης" div_chapter="2" lemma="μέλλω" postag="v-sppafg-" head="103664541" relation="ADV"/>
+    <word id="103664541" form="ἐγένετο" div_chapter="2" lemma="γίγνομαι" postag="v3saim---" head="103664536" relation="ATR"/>
+    <word id="103664542" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664543" relation="ATR"/>
+    <word id="103664543" form="σημεῖον" div_chapter="2" lemma="σημεῖον" postag="n-s---nn-" head="103664541" relation="SBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664544" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664545" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664546" relation="AuxZ"/>
+    <word id="103664546" form="γίνεται" div_chapter="2" lemma="γίγνομαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664547" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212286" id="42" document_id="0086-008" analysis="auto">
+    <word id="103664548" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664555" relation="AuxY"/>
+    <word id="103664549" form="πολλὰ" div_chapter="2" lemma="πολύς" postag="a-p---nn-" head="103664550" relation="ATR"/>
+    <word id="103664550" form="βουλευθέντα" div_chapter="2" lemma="βουλεύω" postag="v-pappnn-" head="103664555" relation="ADV"/>
+    <word id="103664551" form="καλῶς" div_chapter="2" lemma="καλός" postag="d--------" head="103664550" relation="ADV"/>
+    <word id="103664552" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664554" relation="ATR"/>
+    <word id="103664553" form="πραχθῆναι" div_chapter="2" lemma="πράσσω" postag="v--anp---" head="103664554" relation="OBJ"/>
+    <word id="103664554" form="δεόντων" div_chapter="2" lemma="δέω" postag="v-pppang-" head="103664550" relation="OBJ"/>
+    <word id="103664555" form="διελύθη" div_chapter="2" lemma="διαλύω" postag="v3saip---" head="0" relation="PRED"/>
+    <word id="103664556" form="δι’" div_chapter="2" lemma="διά" postag="r--------" head="103664555" relation="AuxP"/>
+    <word id="103664557" form="ἄλλας" div_chapter="2" lemma="ἄλλος" postag="p-p---fa-" head="103664559" relation="ATR"/>
+    <word id="103664558" form="κυριωτέρας" div_chapter="2" lemma="κύριος" postag="a-p---fac" head="103664559" relation="ATR"/>
+    <word id="103664559" form="ἀρχάς" div_chapter="2" lemma="ἀρχή" postag="n-p---fa-" head="103664556" relation="ADV" animacy="nonconc" sense="principle.n.03"/>
+    <word id="103664560" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212287" id="43" document_id="0086-008" analysis="auto">
+    <word id="103664561" form="ὅλως" div_chapter="2" lemma="ὅλος" postag="d--------" head="103664565" relation="ADV"/>
+    <word id="103664562" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664575" relation="AuxY"/>
+    <word id="103664563" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664565" relation="AuxZ"/>
+    <word id="103664564" form="πᾶν" div_chapter="2" lemma="πᾶς" postag="p-s---nn-" head="103664565" relation="SBJ"/>
+    <word id="103664565" form="γίνεται" div_chapter="2" lemma="γίγνομαι" postag="v3spim---" head="103664575" relation="PRED_CO"/>
+    <word id="103664566" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664567" relation="ATR"/>
+    <word id="103664567" form="μελλῆσαν" div_chapter="2" lemma="μέλλω" postag="v-sapann-" head="103664565" relation="SBJ"/>
+    <word id="103664568" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664569" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664572" relation="AuxZ"/>
+    <word id="103664570" form="-δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664575" relation="AuxY"/>
+    <word id="103664571" form="τα-" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664572" relation="ATR"/>
+    <word id="103664572" form="ταὐτὸ" div_chapter="2" lemma="αὐτός" postag="p-s---nn-" head="103664574" relation="ATR"/>
+    <word id="103664573" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664574" relation="ATR"/>
+    <word id="103664574" form="ἐσόμενον" div_chapter="2" lemma="εἰμί" postag="v-sfpmnn-" head="103664575" relation="SBJ_CO"/>
+    <word id="103664575" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="0" relation="COORD"/>
+    <word id="103664576" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664577" relation="ATR"/>
+    <word id="103664577" form="μέλλον" div_chapter="2" lemma="μέλλω" postag="v-sppann-" head="103664575" relation="SBJ_CO"/>
+    <word id="103664578" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189285" form="E" lemma="E" postag="z--------" head="103664575" relation="PRED_CO" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212288" id="44" document_id="0086-008" analysis="auto">
+    <word id="103664579" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="103664583" relation="AuxY"/>
+    <word id="103664580" form="ὅμως" div_chapter="2" lemma="ὅμως" postag="d--------" head="103664583" relation="ADV"/>
+    <word id="103664581" form="ἀρχάς" div_chapter="2" lemma="ἀρχή" postag="n-p---fa-" head="103664584" relation="SBJ" animacy="time" sense="beginning.n.01"/>
+    <word id="103664582" form="τε" div_chapter="2" lemma="τε" postag="c--------" head="103664584" relation="AuxY"/>
+    <word id="103664583" form="λεκτέον" div_chapter="2" lemma="λεκτέος" postag="a-s---nn-" head="0" relation="PRED"/>
+    <word id="103664584" form="εἶναι" div_chapter="2" lemma="εἰμί" postag="v--pna---" head="103664583" relation="OBJ"/>
+    <word id="103664585" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664586" form="ἀφ’" div_chapter="2" lemma="ἀπό" postag="r--------" head="103664589" relation="AuxP"/>
+    <word id="103664587" form="ὧν" div_chapter="2" lemma="ὅς" postag="p-p---fg-" head="103664586" relation="ADV"/>
+    <word id="103664588" form="οὐκ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664589" relation="AuxZ"/>
+    <word id="103664589" form="ἐπετελέσθη" div_chapter="2" lemma="ἐπιτελέω" postag="v3saip---" head="103664591" relation="ATR_CO"/>
+    <word id="103664590" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664591" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664581" relation="COORD"/>
+    <word id="103664592" form="σημεῖα" div_chapter="2" lemma="σημεῖον" postag="n-p---nn-" head="103664593" relation="SBJ" animacy="nonconc" sense="sign.n.01"/>
+    <word id="103664593" form="πέφυκε" div_chapter="2" lemma="φύω" postag="v3sria---" head="103664591" relation="ATR_CO"/>
+    <word id="103664594" form="ταῦτα" div_chapter="2" lemma="οὗτος" postag="p-p---nn-" head="103664593" relation="SBJ"/>
+    <word id="103664595" form="τινῶν" div_chapter="2" lemma="τις" postag="p-p---ng-" head="103664597" relation="SBJ"/>
+    <word id="103664596" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664597" relation="AuxZ"/>
+    <word id="103664597" form="γενομένων" div_chapter="2" lemma="γίγνομαι" postag="v-papmng-" head="103664593" relation="ADV"/>
+    <word id="103664598" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212289" id="45" document_id="0086-008" analysis="auto">
+    <word id="103664599" form="περὶ" div_chapter="2" lemma="περί" postag="r--------" head="103664622" relation="AuxP"/>
+    <word id="103664600" form="δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664650" relation="AuxY"/>
+    <word id="103664601" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664604" relation="ATR"/>
+    <word id="103664602" form="μὴ" div_chapter="2" lemma="μή" postag="d--------" head="103664604" relation="AuxZ"/>
+    <word id="103664603" form="τοιαύτας" div_chapter="2" lemma="τοιοῦτος" postag="p-p---fa-" head="103664605" relation="ATR"/>
+    <word id="103664604" form="ἐχόντων" div_chapter="2" lemma="ἔχω" postag="v-pppang-" head="103664599" relation="ADV"/>
+    <word id="103664605" form="ἀρχὰς" div_chapter="2" lemma="ἀρχή" postag="n-p---fa-" head="103664618" relation="OBJ_CO" animacy="time" sense="beginning.n.01"/>
+    <word id="103664606" form="ἐνυπνίων" div_chapter="2" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664605" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664607" form="οἵας" div_chapter="2" lemma="οἷος" postag="p-p---fa-" head="103664608" relation="OBJ"/>
+    <word id="103664608" form="εἴπομεν" div_chapter="2" lemma="λέγω" postag="v1paia---" head="103664605" relation="ATR"/>
+    <word id="103664609" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664610" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="103664618" relation="AuxY"/>
+    <word id="103664611" form="ὑπερορίας" div_chapter="2" lemma="ὑπερορία" postag="n-p---fa-" head="103664618" relation="OBJ_CO" animacy="nonconc" sense="margin.n.01"/>
+    <word id="103664612" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664618" relation="AuxY"/>
+    <word id="103664613" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103664614" relation="ATR"/>
+    <word id="103664614" form="χρόνοις" div_chapter="2" lemma="χρόνος" postag="n-p---md-" head="103664618" relation="OBJ_CO" animacy="time" sense="time.n.05"/>
+    <word id="103664615" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664618" relation="AuxY"/>
+    <word id="103664616" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103664617" relation="ATR"/>
+    <word id="103664617" form="τόποις" div_chapter="2" lemma="τόπος" postag="n-p---md-" head="103664618" relation="OBJ_CO" animacy="place" sense="topographic_point.n.01"/>
+    <word id="103664618" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664604" relation="COORD"/>
+    <word id="103664619" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---nd-" head="103664620" relation="ATR"/>
+    <word id="103664620" form="μεγέθεσιν" div_chapter="2" lemma="μέγεθος" postag="n-p---nd-" head="103664618" relation="OBJ_CO" animacy="nonconc" sense="size.n.01"/>
+    <word id="103664621" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664622" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664628" relation="AuxY"/>
+    <word id="103664623" form="τούτων" div_chapter="2" lemma="οὗτος" postag="p-p---ng-" head="103664625" relation="ATR"/>
+    <word id="103664624" form="μὲν" div_chapter="2" lemma="μέν" postag="g--------" head="103664628" relation="AuxY"/>
+    <word id="103664625" form="μηδέν" div_chapter="2" lemma="μηδείς" postag="p-s---na-" head="103664632" relation="ADV"/>
+    <word id="103664626" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664627" form="μὴ" div_chapter="2" lemma="μή" postag="d--------" head="103664632" relation="AuxZ"/>
+    <word id="103664628" form="μέντοι" div_chapter="2" lemma="μέντοι" postag="c--------" head="103664632" relation="AuxY"/>
+    <word id="103664629" form="γε" div_chapter="2" lemma="γε" postag="g--------" head="103664632" relation="AuxZ"/>
+    <word id="103664630" form="ἐν" div_chapter="2" lemma="ἐν" postag="r--------" head="103664632" relation="AuxP"/>
+    <word id="103664631" form="αὑτοῖς" div_chapter="2" lemma="ἑαυτοῦ" postag="p-p---md-" head="103664630" relation="ADV"/>
+    <word id="103664632" form="ἐχόντων" div_chapter="2" lemma="ἔχω" postag="v-pppamg-" head="103664650" relation="ADV"/>
+    <word id="103664633" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664634" relation="ATR"/>
+    <word id="103664634" form="ἀρχὰς" div_chapter="2" lemma="ἀρχή" postag="n-p---fa-" head="103664632" relation="OBJ" animacy="time" sense="beginning.n.01"/>
+    <word id="103664635" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---mg-" head="103664636" relation="ATR"/>
+    <word id="103664636" form="ἰδόντων" div_chapter="2" lemma="ὁράω" postag="v-papamg-" head="103664634" relation="ATR"/>
+    <word id="103664637" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664638" relation="ATR"/>
+    <word id="103664638" form="ἐνύπνιον" div_chapter="2" lemma="ἐνύπνιον" postag="n-s---na-" head="103664636" relation="OBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664639" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664640" form="εἰ" div_chapter="2" lemma="εἰ" postag="c--------" head="103664632" relation="AuxC"/>
+    <word id="103664641" form="μὴ" div_chapter="2" lemma="μή" postag="d--------" head="103664642" relation="AuxZ"/>
+    <word id="103664642" form="γίνεται" div_chapter="2" lemma="γίγνομαι" postag="v3spim---" head="103664640" relation="ADV"/>
+    <word id="103664643" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664644" relation="ATR"/>
+    <word id="103664644" form="προορᾶν" div_chapter="2" lemma="προοράω" postag="v--pna---" head="103664642" relation="SBJ"/>
+    <word id="103664645" form="ἀπὸ" div_chapter="2" lemma="ἀπό" postag="r--------" head="103664644" relation="AuxP"/>
+    <word id="103664646" form="συμπτώματος" div_chapter="2" lemma="σύμπτωμα" postag="n-s---ng-" head="103664645" relation="ADV" animacy="nonconc" sense="coincidence.n.01"/>
+    <word id="103664647" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664648" form="τοιόνδ’" div_chapter="2" lemma="τοιόσδε" postag="p-s---nn-" head="103664650" relation="PNOM"/>
+    <word id="103664649" form="ἂν" div_chapter="2" lemma="ἄν" postag="g--------" head="103664650" relation="AuxY"/>
+    <word id="103664650" form="εἴη" div_chapter="2" lemma="εἰμί" postag="v3spoa---" head="0" relation="PRED"/>
+    <word id="103664651" form="μᾶλλον" div_chapter="2" lemma="μάλα" postag="d-------c" head="103664650" relation="ADV"/>
+    <word id="103664652" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664651" relation="AuxC"/>
+    <word id="103664653" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="1000189286" relation="AuxC"/>
+    <word id="103664654" form="λέγει" div_chapter="2" lemma="λέγω" postag="v3spia---" head="103664653" relation="ADV"/>
+    <word id="103664655" form="Δημόκριτος" div_chapter="2" lemma="Δημόκριτος" postag="n-s---mn-" head="103664654" relation="SBJ" animacy="human" sense="democritus.n.01"/>
+    <word id="103664656" form="εἴδωλα" div_chapter="2" lemma="εἴδωλον" postag="n-p---na-" head="103664657" relation="OBJ_CO" animacy="nonconc" sense="image.n.01"/>
+    <word id="103664657" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664659" relation="COORD"/>
+    <word id="103664658" form="ἀπορροὰς" div_chapter="2" lemma="ἀπορροή" postag="n-p---fa-" head="103664657" relation="OBJ_CO" animacy="nonconc" sense="outflow.n.02"/>
+    <word id="103664659" form="αἰτιώμενος" div_chapter="2" lemma="αἰτιάομαι" postag="v-sppmmn-" head="103664650" relation="ADV"/>
+    <word id="103664660" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189286" form="E" lemma="E" postag="z--------" head="103664652" relation="ADV" artificial="elliptic" div_chapter="2"/>
+    <word id="1000189287" form="E" lemma="E" postag="z--------" head="103664652" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212290" id="46" document_id="0086-008" analysis="auto">
+    <word id="103664661" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664694" relation="AuxC"/>
+    <word id="103664662" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664694" relation="AuxY"/>
+    <word id="103664663" form="ὅταν" div_chapter="2" lemma="ὅταν" postag="c--------" head="103664694" relation="AuxC"/>
+    <word id="103664664" form="κινήσῃ" div_chapter="2" lemma="κινέω" postag="v3sasa---" head="103664663" relation="ADV"/>
+    <word id="103664665" form="τι" div_chapter="2" lemma="τις" postag="p-s---na-" head="103664664" relation="OBJ"/>
+    <word id="103664666" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664667" relation="ATR"/>
+    <word id="103664667" form="ὕδωρ" div_chapter="2" lemma="ὕδωρ" postag="n-s---na-" head="103664668" relation="OBJ_CO" animacy="concrete" sense="water.n.01"/>
+    <word id="103664668" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664664" relation="COORD"/>
+    <word id="103664669" form="τὸν" div_chapter="2" lemma="ὁ" postag="l-s---ma-" head="103664670" relation="ATR"/>
+    <word id="103664670" form="ἀέρα" div_chapter="2" lemma="ἀήρ" postag="n-s---ma-" head="103664668" relation="OBJ_CO" animacy="natphen" sense="air.n.01"/>
+    <word id="103664671" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664672" form="τοῦθ’" div_chapter="2" lemma="οὗτος" postag="p-s---na-" head="103664674" relation="OBJ"/>
+    <word id="103664673" form="ἕτερον" div_chapter="2" lemma="ἕτερος" postag="p-s---na-" head="103664672" relation="ATR"/>
+    <word id="103664674" form="ἐκίνησε" div_chapter="2" lemma="κινέω" postag="v3saia---" head="103664676" relation="ADV_CO"/>
+    <word id="103664675" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664676" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664661" relation="COORD"/>
+    <word id="103664677" form="παυσαμένου" div_chapter="2" lemma="παύω" postag="v-sapmmg-" head="103664679" relation="ADV"/>
+    <word id="103664678" form="ἐκείνου" div_chapter="2" lemma="ἐκεῖνος" postag="p-s---mg-" head="103664677" relation="SBJ"/>
+    <word id="103664679" form="συμβαίνει" div_chapter="2" lemma="συμβαίνω" postag="v3spia---" head="103664676" relation="ADV_CO"/>
+    <word id="103664680" form="τὴν" div_chapter="2" lemma="ὁ" postag="l-s---fa-" head="103664682" relation="ATR"/>
+    <word id="103664681" form="τοιαύτην" div_chapter="2" lemma="τοιοῦτος" postag="p-s---fa-" head="103664682" relation="ATR"/>
+    <word id="103664682" form="κίνησιν" div_chapter="2" lemma="κίνησις" postag="n-s---fa-" head="103664683" relation="OBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664683" form="προϊέναι" div_chapter="2" lemma="προέρχομαι" postag="v--pna---" head="103664679" relation="SBJ"/>
+    <word id="103664684" form="μέχρι" div_chapter="2" lemma="μέχρι" postag="r--------" head="103664683" relation="AuxP"/>
+    <word id="103664685" form="τινός" div_chapter="2" lemma="τις" postag="p-s---ng-" head="103664684" relation="ADV"/>
+    <word id="103664686" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664687" form="τοῦ" div_chapter="2" lemma="ὁ" postag="l-s---mg-" head="103664688" relation="ATR"/>
+    <word id="103664688" form="κινήσαντος" div_chapter="2" lemma="κινέω" postag="v-sapamg-" head="103664690" relation="SBJ"/>
+    <word id="103664689" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664690" relation="AuxZ"/>
+    <word id="103664690" form="παρόντος" div_chapter="2" lemma="πάρειμι" postag="v-sppamg-" head="103664679" relation="ADV"/>
+    <word id="103664691" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664692" form="οὕτως" div_chapter="2" lemma="οὕτως" postag="d--------" head="103664694" relation="ADV"/>
+    <word id="103664693" form="οὐδὲν" div_chapter="2" lemma="οὐδείς" postag="p-s---nn-" head="103664694" relation="SBJ"/>
+    <word id="103664694" form="κωλύει" div_chapter="2" lemma="κωλύω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664695" form="κίνησίν" div_chapter="2" lemma="κίνησις" postag="n-s---fa-" head="103664697" relation="OBJ_CO" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664696" form="τινα" div_chapter="2" lemma="τις" postag="p-s---ca-" head="103664695" relation="ATR"/>
+    <word id="103664697" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664699" relation="COORD"/>
+    <word id="103664698" form="αἴσθησιν" div_chapter="2" lemma="αἴσθησις" postag="n-s---fa-" head="103664697" relation="OBJ_CO" animacy="nonconc" sense="sense.n.03"/>
+    <word id="103664699" form="ἀφικνεῖσθαι" div_chapter="2" lemma="ἀφικνέομαι" postag="v--pnm---" head="103664694" relation="OBJ"/>
+    <word id="103664700" form="πρὸς" div_chapter="2" lemma="πρός" postag="r--------" head="103664699" relation="AuxP"/>
+    <word id="103664701" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664702" relation="ATR"/>
+    <word id="103664702" form="ψυχὰς" div_chapter="2" lemma="ψυχή" postag="n-p---fa-" head="103664700" relation="ADV" animacy="nonconc" sense="soul.n.01"/>
+    <word id="103664703" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664704" relation="ATR"/>
+    <word id="103664704" form="ἐνυπνιαζούσας" div_chapter="2" lemma="ἐνυπνιάζω" postag="v-pppafa-" head="103664702" relation="ATR"/>
+    <word id="103664705" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664706" form="ἀφ’" div_chapter="2" lemma="ἀπό" postag="r--------" head="103664711" relation="AuxP"/>
+    <word id="103664707" form="ὧν" div_chapter="2" lemma="ὅς" postag="p-p---fg-" head="103664706" relation="ADV"/>
+    <word id="103664708" form="ἐκεῖνος" div_chapter="2" lemma="ἐκεῖνος" postag="p-s---mn-" head="103664711" relation="SBJ"/>
+    <word id="103664709" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---na-" head="103664710" relation="ATR"/>
+    <word id="103664710" form="εἴδωλα" div_chapter="2" lemma="εἴδωλον" postag="n-p---na-" head="103664712" relation="OBJ_CO" animacy="nonconc" sense="image.n.01"/>
+    <word id="103664711" form="ποιεῖ" div_chapter="2" lemma="ποιέω" postag="v3spia---" head="103664716" relation="ATR_CO"/>
+    <word id="103664712" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664711" relation="COORD"/>
+    <word id="103664713" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664714" relation="ATR"/>
+    <word id="103664714" form="ἀπορροίας" div_chapter="2" lemma="ἀπόρροια" postag="n-p---fa-" head="103664712" relation="OBJ_CO" animacy="nonconc" sense="emanation.n.01"/>
+    <word id="103664715" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664716" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664702" relation="COORD"/>
+    <word id="103664717" form="ὅπῃ" div_chapter="2" lemma="ὅπῃ" postag="d--------" head="103664719" relation="ADV"/>
+    <word id="103664718" form="δὴ" div_chapter="2" lemma="δή" postag="g--------" head="103664719" relation="AuxY"/>
+    <word id="103664719" form="ἔτυχεν" div_chapter="2" lemma="τυγχάνω" postag="v3saia---" head="103664716" relation="ATR_CO"/>
+    <word id="103664720" form="ἀφικνουμένας" div_chapter="2" lemma="ἀφικνέομαι" postag="v-pppmfa-" head="103664723" relation="ADV"/>
+    <word id="103664721" form="μᾶλλον" div_chapter="2" lemma="μάλα" postag="d-------c" head="103664720" relation="ADV"/>
+    <word id="103664722" form="αἰσθητὰς" div_chapter="2" lemma="αἰσθητός" postag="a-p---fa-" head="103664723" relation="PNOM"/>
+    <word id="103664723" form="εἶναι" div_chapter="2" lemma="εἰμί" postag="v--pna---" head="103664719" relation="SBJ"/>
+    <word id="103664724" form="νύκτωρ" div_chapter="2" lemma="νύκτωρ" postag="d--------" head="103664723" relation="ADV"/>
+    <word id="103664725" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664723" relation="AuxP"/>
+    <word id="103664726" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664730" relation="ATR"/>
+    <word id="103664727" form="μεθ’" div_chapter="2" lemma="μετά" postag="r--------" head="103664729" relation="AuxP"/>
+    <word id="103664728" form="ἡμέραν" div_chapter="2" lemma="ἡμέρα" postag="n-s---fa-" head="103664727" relation="ADV" animacy="time" sense="day.n.04"/>
+    <word id="103664729" form="φερομένας" div_chapter="2" lemma="φέρω" postag="v-pppmfa-" head="103664730" relation="SBJ"/>
+    <word id="103664730" form="διαλύεσθαι" div_chapter="2" lemma="διαλύω" postag="v--pnm---" head="103664747" relation="ADV_CO"/>
+    <word id="103664731" form="μᾶλλον" div_chapter="2" lemma="μάλα" postag="d-------c" head="103664730" relation="ADV"/>
+    <word id="103664732" form="(" div_chapter="2" lemma="(" postag="u--------" head="0" relation="AuxG"/>
+    <word id="103664733" form="ἀταραχωδέστερος" div_chapter="2" lemma="ἀταραχώδης" postag="a-s---mnc" head="1000189289" relation="PNOM"/>
+    <word id="103664734" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="1000189288" relation="AuxY"/>
+    <word id="103664735" form="ὁ" div_chapter="2" lemma="ὁ" postag="l-s---mn-" head="103664736" relation="ATR"/>
+    <word id="103664736" form="ἀὴρ" div_chapter="2" lemma="ἀήρ" postag="n-s---mn-" head="1000189288" relation="SBJ" animacy="nonconc" sense="air.n.01"/>
+    <word id="103664737" form="τῆς" div_chapter="2" lemma="ὁ" postag="l-s---fg-" head="103664738" relation="ATR"/>
+    <word id="103664738" form="νυκτὸς" div_chapter="2" lemma="νύξ" postag="n-s---fg-" head="103664733" relation="ADV" animacy="time" sense="night.n.01"/>
+    <word id="103664739" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664733" relation="AuxP"/>
+    <word id="103664740" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664742" relation="ATR"/>
+    <word id="103664741" form="νηνεμωτέρας" div_chapter="2" lemma="νήνεμος" postag="a-p---fac" head="103664742" relation="PNOM"/>
+    <word id="103664742" form="εἶναι" div_chapter="2" lemma="εἰμί" postag="v--pna---" head="103664739" relation="ADV"/>
+    <word id="103664743" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664744" relation="ATR"/>
+    <word id="103664744" form="νύκτας" div_chapter="2" lemma="νύξ" postag="n-p---fa-" head="103664742" relation="ADV" animacy="time" sense="night.n.01"/>
+    <word id="103664745" form=")" div_chapter="2" lemma=")" postag="u--------" head="0" relation="AuxG"/>
+    <word id="103664746" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664747" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664725" relation="COORD"/>
+    <word id="103664748" form="ἐν" div_chapter="2" lemma="ἐν" postag="r--------" head="103664751" relation="AuxP"/>
+    <word id="103664749" form="τῷ" div_chapter="2" lemma="ὁ" postag="l-s---nd-" head="103664750" relation="ATR"/>
+    <word id="103664750" form="σώματι" div_chapter="2" lemma="σῶμα" postag="n-s---nd-" head="103664748" relation="ADV" animacy="body" sense="body.n.01"/>
+    <word id="103664751" form="ποιεῖν" div_chapter="2" lemma="ποιέω" postag="v--pna---" head="103664747" relation="ADV_CO"/>
+    <word id="103664752" form="αἴσθησιν" div_chapter="2" lemma="αἴσθησις" postag="n-s---fa-" head="103664751" relation="OBJ" animacy="nonconc" sense="sense.n.03"/>
+    <word id="103664753" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664751" relation="AuxP"/>
+    <word id="103664754" form="τὸν" div_chapter="2" lemma="ὁ" postag="l-s---ma-" head="103664755" relation="ATR"/>
+    <word id="103664755" form="ὕπνον" div_chapter="2" lemma="ὕπνος" postag="n-s---ma-" head="103664753" relation="ADV" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103664756" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664757" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664751" relation="AuxP"/>
+    <word id="103664758" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664765" relation="ATR"/>
+    <word id="103664759" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664762" relation="AuxZ"/>
+    <word id="103664760" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---fg-" head="103664762" relation="ATR"/>
+    <word id="103664761" form="μικρῶν" div_chapter="2" lemma="μικρός" postag="a-p---fg-" head="103664762" relation="ATR"/>
+    <word id="103664762" form="κινήσεων" div_chapter="2" lemma="κίνησις" postag="n-p---fg-" head="103664766" relation="OBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664763" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---fg-" head="103664762" relation="ATR"/>
+    <word id="103664764" form="ἐντὸς" div_chapter="2" lemma="ἐντός" postag="r--------" head="103664762" relation="ATR"/>
+    <word id="103664765" form="αἰσθάνεσθαι" div_chapter="2" lemma="αἰσθάνομαι" postag="v--pnm---" head="103664757" relation="ADV"/>
+    <word id="103664766" form="καθεύδοντας" div_chapter="2" lemma="καθεύδω" postag="v-pppama-" head="103664765" relation="ADV"/>
+    <word id="103664767" form="μᾶλλον" div_chapter="2" lemma="μάλα" postag="d-------c" head="103664765" relation="ADV"/>
+    <word id="103664768" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103664767" relation="AuxC"/>
+    <word id="103664769" form="ἐγρηγορότας" div_chapter="2" lemma="ἐγείρω" postag="v-prpama-" head="1000189288" relation="OBJ"/>
+    <word id="103664770" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189288" form="E" lemma="E" postag="z--------" head="103664768" relation="ADV" artificial="elliptic" div_chapter="2"/>
+    <word id="1000189289" form="E" lemma="E" postag="z--------" head="1000189288" relation="UNLINKED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212291" id="47" document_id="0086-008" analysis="auto">
+    <word id="103664771" form="αὗται" div_chapter="2" lemma="οὗτος" postag="p-p---fn-" head="103664774" relation="ATR"/>
+    <word id="103664772" form="δ’" div_chapter="2" lemma="δέ" postag="c--------" head="103664776" relation="AuxY"/>
+    <word id="103664773" form="αἱ" div_chapter="2" lemma="ὁ" postag="l-p---fn-" head="103664774" relation="ATR"/>
+    <word id="103664774" form="κινήσεις" div_chapter="2" lemma="κίνησις" postag="n-p---fn-" head="103664776" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664775" form="φαντάσματα" div_chapter="2" lemma="φάντασμα" postag="n-p---na-" head="103664776" relation="OBJ" animacy="nonconc" sense="presentation.n.02"/>
+    <word id="103664776" form="ποιοῦσιν" div_chapter="2" lemma="ποιέω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664777" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664778" form="ἐξ" div_chapter="2" lemma="ἐκ" postag="r--------" head="103664780" relation="AuxP"/>
+    <word id="103664779" form="ὧν" div_chapter="2" lemma="ὅς" postag="p-p---ng-" head="103664778" relation="ADV"/>
+    <word id="103664780" form="προορῶσι" div_chapter="2" lemma="προοράω" postag="v3ppia---" head="103664774" relation="ATR"/>
+    <word id="103664781" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---na-" head="103664782" relation="ATR"/>
+    <word id="103664782" form="μέλλοντα" div_chapter="2" lemma="μέλλω" postag="v-pppana-" head="103664780" relation="OBJ"/>
+    <word id="103664783" form="περὶ" div_chapter="2" lemma="περί" postag="r--------" head="103664782" relation="AuxP"/>
+    <word id="103664784" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664785" relation="ATR"/>
+    <word id="103664785" form="τοιούτων" div_chapter="2" lemma="τοιοῦτος" postag="p-p---ng-" head="103664783" relation="ADV"/>
+    <word id="103664786" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212292" id="48" document_id="0086-008" analysis="auto">
+    <word id="103664787" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664790" relation="AuxY"/>
+    <word id="103664788" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664790" relation="AuxP"/>
+    <word id="103664789" form="ταῦτα" div_chapter="2" lemma="οὗτος" postag="p-p---na-" head="103664788" relation="ADV"/>
+    <word id="103664790" form="συμβαίνει" div_chapter="2" lemma="συμβαίνω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664791" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664792" relation="ATR"/>
+    <word id="103664792" form="πάθος" div_chapter="2" lemma="πάθος" postag="n-s---nn-" head="103664790" relation="SBJ" animacy="nonconc" sense="condition.n.01"/>
+    <word id="103664793" form="τοῦτο" div_chapter="2" lemma="οὗτος" postag="p-s---nn-" head="103664792" relation="ATR"/>
+    <word id="103664794" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103664795" relation="ATR"/>
+    <word id="103664795" form="τυχοῦσι" div_chapter="2" lemma="τυγχάνω" postag="v-papamd-" head="103664796" relation="OBJ_CO"/>
+    <word id="103664796" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664790" relation="COORD"/>
+    <word id="103664797" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664799" relation="AuxZ"/>
+    <word id="103664798" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103664799" relation="ATR"/>
+    <word id="103664799" form="φρονιμωτάτοις" div_chapter="2" lemma="φρόνιμος" postag="a-p---mds" head="103664796" relation="OBJ_CO"/>
+    <word id="103664800" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212293" id="49" document_id="0086-008" analysis="auto">
+    <word id="103664801" form="μεθ’" div_chapter="2" lemma="μετά" postag="r--------" head="103664805" relation="AuxP"/>
+    <word id="103664802" form="ἡμέραν" div_chapter="2" lemma="ἡμέρα" postag="n-s---fa-" head="103664807" relation="ADV_CO" animacy="time" sense="day.n.04"/>
+    <word id="103664803" form="τε" div_chapter="2" lemma="τε" postag="c--------" head="103664805" relation="AuxY"/>
+    <word id="103664804" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664805" relation="AuxY"/>
+    <word id="103664805" form="ἐγίνετ’" div_chapter="2" lemma="γίγνομαι" postag="v3siim---" head="0" relation="PRED"/>
+    <word id="103664806" form="ἂν" div_chapter="2" lemma="ἄν" postag="g--------" head="103664805" relation="AuxY"/>
+    <word id="103664807" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664801" relation="COORD"/>
+    <word id="103664808" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103664809" relation="ATR"/>
+    <word id="103664809" form="σοφοῖς" div_chapter="2" lemma="σοφός" postag="a-p---md-" head="103664807" relation="ADV_CO"/>
+    <word id="103664810" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664811" form="εἰ" div_chapter="2" lemma="εἰ" postag="c--------" head="103664805" relation="AuxC"/>
+    <word id="103664812" form="θεὸς" div_chapter="2" lemma="θεός" postag="n-s---mn-" head="103664813" relation="PNOM" animacy="human" sense="deity.n.01"/>
+    <word id="103664813" form="ἦν" div_chapter="2" lemma="εἰμί" postag="v3siia---" head="103664811" relation="ADV"/>
+    <word id="103664814" form="ὁ" div_chapter="2" lemma="ὁ" postag="l-s---mn-" head="103664815" relation="ATR"/>
+    <word id="103664815" form="πέμπων" div_chapter="2" lemma="πέμπω" postag="v-sppamn-" head="103664813" relation="PNOM"/>
+    <word id="103664816" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212294" id="50" document_id="0086-008" analysis="auto">
+    <word id="103664817" form="οὕτω" div_chapter="2" lemma="οὕτως" postag="d--------" head="1000189290" relation="ADV"/>
+    <word id="103664818" form="δ’" div_chapter="2" lemma="δέ" postag="c--------" head="1000189290" relation="AuxY"/>
+    <word id="103664819" form="εἰκὸς" div_chapter="2" lemma="ἔοικα" postag="v-srpann-" head="1000189290" relation="PNOM"/>
+    <word id="103664820" form="τοὺς" div_chapter="2" lemma="ὁ" postag="l-p---ma-" head="103664821" relation="ATR"/>
+    <word id="103664821" form="τυχόντας" div_chapter="2" lemma="τυγχάνω" postag="v-papama-" head="103664822" relation="SBJ"/>
+    <word id="103664822" form="προορᾶν" div_chapter="2" lemma="προοράω" postag="v--pna---" head="1000189290" relation="SBJ"/>
+    <word id="103664823" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189290" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212295" id="51" document_id="0086-008" analysis="auto">
+    <word id="103664824" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103664826" relation="ATR"/>
+    <word id="103664825" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664843" relation="AuxY"/>
+    <word id="103664826" form="διάνοια" div_chapter="2" lemma="διάνοια" postag="n-s---fn-" head="1000189291" relation="SBJ" animacy="nonconc" sense="mind.n.01"/>
+    <word id="103664827" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664828" relation="ATR"/>
+    <word id="103664828" form="τοιούτων" div_chapter="2" lemma="τοιοῦτος" postag="p-p---ng-" head="103664826" relation="ATR"/>
+    <word id="103664829" form="οὐ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664830" relation="AuxZ"/>
+    <word id="103664830" form="φροντιστικὴ" div_chapter="2" lemma="φροντιστικός" postag="a-s---fn-" head="1000189291" relation="PNOM"/>
+    <word id="103664831" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="1000189291" relation="AuxY"/>
+    <word id="103664832" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664843" relation="AuxC"/>
+    <word id="103664833" form="ἔρημος" div_chapter="2" lemma="ἐρῆμος" postag="a-s---fn-" head="103664834" relation="PNOM_CO"/>
+    <word id="103664834" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="1000189291" relation="COORD"/>
+    <word id="103664835" form="κενὴ" div_chapter="2" lemma="κενός" postag="a-s---fn-" head="103664834" relation="PNOM_CO"/>
+    <word id="103664836" form="πάντων" div_chapter="2" lemma="πᾶς" postag="p-p---ng-" head="103664834" relation="ATR"/>
+    <word id="103664837" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664838" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664843" relation="AuxY"/>
+    <word id="103664839" form="κινηθεῖσα" div_chapter="2" lemma="κινέω" postag="v-sappfn-" head="103664843" relation="ADV"/>
+    <word id="103664840" form="κατὰ" div_chapter="2" lemma="κατά" postag="r--------" head="103664839" relation="AuxP"/>
+    <word id="103664841" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664842" relation="ATR"/>
+    <word id="103664842" form="κινοῦν" div_chapter="2" lemma="κινέω" postag="v-sppana-" head="103664840" relation="ADV"/>
+    <word id="103664843" form="ἄγεται" div_chapter="2" lemma="ἄγω" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664844" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189291" form="E" lemma="E" postag="z--------" head="103664832" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212296" id="52" document_id="0086-008" analysis="auto">
+    <word id="103664845" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="1000189292" relation="AuxY"/>
+    <word id="103664846" form="τοῦ" div_chapter="2" lemma="ὁ" postag="l-s---ng-" head="103664850" relation="ATR"/>
+    <word id="103664847" form="ἐνίους" div_chapter="2" lemma="ἔνιοι" postag="a-p---ma-" head="103664850" relation="SBJ"/>
+    <word id="103664848" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---mg-" head="103664849" relation="ATR"/>
+    <word id="103664849" form="ἐκστατικῶν" div_chapter="2" lemma="ἐκστατικός" postag="a-p---mg-" head="103664847" relation="ATR"/>
+    <word id="103664850" form="προορᾶν" div_chapter="2" lemma="προοράω" postag="v--pna---" head="1000189292" relation="SBJ"/>
+    <word id="103664851" form="αἴτιον" div_chapter="2" lemma="αἴτιος" postag="a-s---nn-" head="1000189292" relation="PNOM"/>
+    <word id="103664852" form="ὅτι" div_chapter="2" lemma="ὅτι" postag="c--------" head="1000189292" relation="AuxC"/>
+    <word id="103664853" form="αἱ" div_chapter="2" lemma="ὁ" postag="l-p---fn-" head="103664855" relation="ATR"/>
+    <word id="103664854" form="οἰκεῖαι" div_chapter="2" lemma="οἰκεῖος" postag="a-p---fn-" head="103664855" relation="ATR"/>
+    <word id="103664855" form="κινήσεις" div_chapter="2" lemma="κίνησις" postag="n-p---fn-" head="103664858" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664856" form="οὐκ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664857" relation="AuxZ"/>
+    <word id="103664857" form="ἐνοχλοῦσιν" div_chapter="2" lemma="ἐνοχλέω" postag="v3ppia---" head="103664858" relation="SBJ_CO"/>
+    <word id="103664858" form="ἀλλ’" div_chapter="2" lemma="ἀλλά" postag="c--------" head="103664852" relation="COORD"/>
+    <word id="103664859" form="ἀπορραπίζονται" div_chapter="2" lemma="ἀπορραπίζω" postag="v3ppim---" head="103664858" relation="SBJ_CO"/>
+    <word id="103664860" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189292" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212297" id="53" document_id="0086-008" analysis="auto">
+    <word id="103664861" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664862" relation="ATR"/>
+    <word id="103664862" form="ξενικῶν" div_chapter="2" lemma="ξενικός" postag="a-p---ng-" head="103664865" relation="OBJ"/>
+    <word id="103664863" form="οὖν" div_chapter="2" lemma="οὖν" postag="g--------" head="103664865" relation="AuxY"/>
+    <word id="103664864" form="μάλιστα" div_chapter="2" lemma="μάλα" postag="d-------s" head="103664865" relation="ADV"/>
+    <word id="103664865" form="αἰσθάνονται" div_chapter="2" lemma="αἰσθάνομαι" postag="v3ppim---" head="0" relation="PRED"/>
+    <word id="103664866" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212298" id="54" document_id="0086-008" analysis="auto">
+    <word id="103664867" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664871" relation="ATR"/>
+    <word id="103664868" form="δέ" div_chapter="2" lemma="δέ" postag="c--------" head="103664881" relation="AuxY"/>
+    <word id="103664869" form="τινας" div_chapter="2" lemma="τις" postag="p-p---ca-" head="103664871" relation="SBJ"/>
+    <word id="103664870" form="εὐθυονείρους" div_chapter="2" lemma="εὐθυόνειρος" postag="a-p---ma-" head="103664871" relation="PNOM"/>
+    <word id="103664871" form="εἶναι" div_chapter="2" lemma="εἰμί" postag="v--pna---" head="103664881" relation="SBJ"/>
+    <word id="103664872" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664880" relation="AuxY"/>
+    <word id="103664873" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664880" relation="ATR"/>
+    <word id="103664874" form="τοὺς" div_chapter="2" lemma="ὁ" postag="l-p---ma-" head="103664875" relation="ATR"/>
+    <word id="103664875" form="γνωρίμους" div_chapter="2" lemma="γνώριμος" postag="a-p---ma-" head="103664880" relation="SBJ"/>
+    <word id="103664876" form="περὶ" div_chapter="2" lemma="περί" postag="r--------" head="103664880" relation="AuxP"/>
+    <word id="103664877" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103664878" relation="ATR"/>
+    <word id="103664878" form="γνωρίμων" div_chapter="2" lemma="γνώριμος" postag="a-p---ng-" head="103664876" relation="ADV"/>
+    <word id="103664879" form="μάλιστα" div_chapter="2" lemma="μάλα" postag="d-------s" head="103664880" relation="ADV"/>
+    <word id="103664880" form="προορᾶν" div_chapter="2" lemma="προοράω" postag="v--pna---" head="103664881" relation="SBJ"/>
+    <word id="103664881" form="συμβαίνει" div_chapter="2" lemma="συμβαίνω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664882" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664881" relation="AuxP"/>
+    <word id="103664883" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664889" relation="ATR"/>
+    <word id="103664884" form="μάλιστα" div_chapter="2" lemma="μάλα" postag="d-------s" head="103664889" relation="ADV"/>
+    <word id="103664885" form="τοὺς" div_chapter="2" lemma="ὁ" postag="l-p---ma-" head="103664886" relation="ATR"/>
+    <word id="103664886" form="γνωρίμους" div_chapter="2" lemma="γνώριμος" postag="a-p---ma-" head="103664889" relation="SBJ"/>
+    <word id="103664887" form="ὑπὲρ" div_chapter="2" lemma="ὑπέρ" postag="r--------" head="103664889" relation="AuxP"/>
+    <word id="103664888" form="ἀλλήλων" div_chapter="2" lemma="ἀλλήλων" postag="p-p---mg-" head="103664887" relation="ADV"/>
+    <word id="103664889" form="φροντίζειν" div_chapter="2" lemma="φροντίζω" postag="v--pna---" head="103664882" relation="ADV"/>
+    <word id="103664890" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212299" id="55" document_id="0086-008" analysis="auto">
+    <word id="103664891" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664900" relation="AuxC"/>
+    <word id="103664892" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664897" relation="AuxY"/>
+    <word id="103664893" form="πόρρω" div_chapter="2" lemma="πρόσω" postag="d--------" head="103664894" relation="PNOM"/>
+    <word id="103664894" form="ὄντων" div_chapter="2" lemma="εἰμί" postag="v-pppang-" head="103664897" relation="ADV"/>
+    <word id="103664895" form="τάχιστα" div_chapter="2" lemma="ταχύς" postag="a-p---nas" head="103664897" relation="ADV"/>
+    <word id="103664896" form="γνωρίζουσι" div_chapter="2" lemma="γνωρίζω" postag="v3ppia---" head="103664897" relation="ADV_CO"/>
+    <word id="103664897" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664891" relation="COORD"/>
+    <word id="103664898" form="αἰσθάνονται" div_chapter="2" lemma="αἰσθάνομαι" postag="v3ppim---" head="103664897" relation="ADV_CO"/>
+    <word id="103664899" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664900" form="οὕτω" div_chapter="2" lemma="οὕτως" postag="d--------" head="1000189293" relation="ADV"/>
+    <word id="103664901" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664903" relation="AuxZ"/>
+    <word id="103664902" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---fg-" head="103664903" relation="ATR"/>
+    <word id="103664903" form="κινήσεων" div_chapter="2" lemma="κίνησις" postag="n-p---fg-" head="1000189293" relation="OBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664904" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189293" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212300" id="56" document_id="0086-008" analysis="auto">
+    <word id="103664905" form="αἱ" div_chapter="2" lemma="ὁ" postag="l-p---fn-" head="103664910" relation="ATR"/>
+    <word id="103664906" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="1000189294" relation="AuxY"/>
+    <word id="103664907" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---mg-" head="103664908" relation="ATR"/>
+    <word id="103664908" form="γνωρίμων" div_chapter="2" lemma="γνώριμος" postag="a-p---mg-" head="103664910" relation="ATR"/>
+    <word id="103664909" form="γνωριμώτεραι" div_chapter="2" lemma="γνώριμος" postag="a-p---fnc" head="103664910" relation="ATR"/>
+    <word id="103664910" form="κινήσεις" div_chapter="2" lemma="κίνησις" postag="n-p---fn-" head="1000189294" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664911" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189294" form="E" lemma="E" postag="z--------" head="0" relation="PRED" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212301" id="57" document_id="0086-008" analysis="auto">
+    <word id="103664912" form="οἱ" div_chapter="2" lemma="ὁ" postag="l-p---mn-" head="103664914" relation="ATR"/>
+    <word id="103664913" form="δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664924" relation="AuxY"/>
+    <word id="103664914" form="μελαγχολικοὶ" div_chapter="2" lemma="μελαγχολικός" postag="a-p---mn-" head="103664924" relation="SBJ"/>
+    <word id="103664915" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664924" relation="AuxP"/>
+    <word id="103664916" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664917" relation="ATR"/>
+    <word id="103664917" form="σφόδρα" div_chapter="2" lemma="σφόδρα" postag="d--------" head="103664915" relation="ADV"/>
+    <word id="103664918" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664919" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="103664924" relation="AuxC"/>
+    <word id="103664920" form="βάλλοντες" div_chapter="2" lemma="βάλλω" postag="v-pppamn-" head="103664919" relation="ADV"/>
+    <word id="103664921" form="πόρρωθεν" div_chapter="2" lemma="πρόσωθεν" postag="d--------" head="103664920" relation="ADV"/>
+    <word id="103664922" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664923" form="εὔστοχοί" div_chapter="2" lemma="εὔστοχος" postag="a-p---mn-" head="103664924" relation="PNOM"/>
+    <word id="103664924" form="εἰσιν" div_chapter="2" lemma="εἰμί" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664925" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189295" form="E" lemma="E" postag="z--------" head="103664919" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212302" id="58" document_id="0086-008" analysis="auto">
+    <word id="103664926" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664933" relation="AuxY"/>
+    <word id="103664927" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664933" relation="AuxP"/>
+    <word id="103664928" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664929" relation="ATR"/>
+    <word id="103664929" form="μεταβλητικὸν" div_chapter="2" lemma="μεταβλητικός" postag="a-s---na-" head="103664927" relation="ADV"/>
+    <word id="103664930" form="ταχὺ" div_chapter="2" lemma="ταχύς" postag="a-s---na-" head="103664933" relation="ADV"/>
+    <word id="103664931" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103664932" relation="ATR"/>
+    <word id="103664932" form="ἐχόμενον" div_chapter="2" lemma="ἔχω" postag="v-sppmnn-" head="103664933" relation="SBJ"/>
+    <word id="103664933" form="φαντάζεται" div_chapter="2" lemma="φαντάζω" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664934" form="αὐτοῖς" div_chapter="2" lemma="αὐτός" postag="p-p---md-" head="103664933" relation="OBJ"/>
+    <word id="103664935" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212303" id="59" document_id="0086-008" analysis="auto">
+    <word id="103664936" form="ὥσπερ" div_chapter="2" lemma="ὥσπερ" postag="c--------" head="1000189296" relation="AuxC"/>
+    <word id="103664937" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664956" relation="AuxY"/>
+    <word id="103664938" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---na-" head="103664940" relation="ATR"/>
+    <word id="103664939" form="Φιλαιγίδου" div_chapter="2" lemma="Φιλαιγίδης" postag="n-s---mg-" head="103664940" relation="ATR" animacy="nonconc"/>
+    <word id="103664940" form="ποιήματα" div_chapter="2" lemma="ποίημα" postag="n-p---nn-" head="103664941" relation="SBJ_CO" animacy="nonconc" sense="poem.n.01"/>
+    <word id="103664941" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664948" relation="COORD"/>
+    <word id="103664942" form="οἱ" div_chapter="2" lemma="ὁ" postag="l-p---mn-" head="103664943" relation="ATR"/>
+    <word id="103664943" form="ἐμμανεῖς" div_chapter="2" lemma="ἐμμανής" postag="a-p---mn-" head="103664941" relation="SBJ_CO"/>
+    <word id="103664944" form="ἐχόμενα" div_chapter="2" lemma="ἔχω" postag="v-pppmna-" head="103664948" relation="OBJ"/>
+    <word id="103664945" form="τοῦ" div_chapter="2" lemma="ὁ" postag="l-s---ng-" head="103664946" relation="ATR"/>
+    <word id="103664946" form="ὁμοίου" div_chapter="2" lemma="ὅμοιος" postag="a-s---ng-" head="103664944" relation="OBJ"/>
+    <word id="103664947" form="λέγουσι" div_chapter="2" lemma="λέγω" postag="v3ppia---" head="103664948" relation="ADV_CO"/>
+    <word id="103664948" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664936" relation="COORD"/>
+    <word id="103664949" form="διανοοῦνται" div_chapter="2" lemma="διανοέω" postag="v3ppim---" head="103664948" relation="ADV_CO"/>
+    <word id="103664950" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664951" form="οἷον" div_chapter="2" lemma="οἷος" postag="p-s---na-" head="103664956" relation="AuxC"/>
+    <word id="103664952" form="Ἀφροδίτην" div_chapter="2" lemma="Ἀφροδίτη" postag="n-s---fa-" head="1000189296" relation="OBJ" animacy="human" sense="venus.n.01"/>
+    <word id="103664953" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664954" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103664956" relation="AuxY"/>
+    <word id="103664955" form="οὕτω" div_chapter="2" lemma="οὕτως" postag="d--------" head="103664956" relation="ADV"/>
+    <word id="103664956" form="συνείρουσιν" div_chapter="2" lemma="συνείρω" postag="v3ppia---" head="0" relation="PRED"/>
+    <word id="103664957" form="εἰς" div_chapter="2" lemma="εἰς" postag="r--------" head="103664956" relation="AuxP"/>
+    <word id="103664958" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---na-" head="103664959" relation="ATR"/>
+    <word id="103664959" form="πρόσω" div_chapter="2" lemma="πρόσω" postag="d--------" head="103664957" relation="OBJ"/>
+    <word id="103664960" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+    <word id="1000189296" form="E" lemma="E" postag="z--------" head="103664951" relation="ADV" artificial="elliptic" div_chapter="2"/>
+  </sentence>
+  <sentence struct_id="212304" id="60" document_id="0086-008" analysis="auto">
+    <word id="103664961" form="ἔτι" div_chapter="2" lemma="ἔτι" postag="d--------" head="103664967" relation="ADV"/>
+    <word id="103664962" form="δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664967" relation="AuxY"/>
+    <word id="103664963" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103664967" relation="AuxP"/>
+    <word id="103664964" form="τὴν" div_chapter="2" lemma="ὁ" postag="l-s---fa-" head="103664965" relation="ATR"/>
+    <word id="103664965" form="σφοδρότητα" div_chapter="2" lemma="σφοδρότης" postag="n-s---fa-" head="103664963" relation="ADV" animacy="nonconc" sense="vehemence.n.01"/>
+    <word id="103664966" form="οὐκ" div_chapter="2" lemma="οὐ" postag="d--------" head="103664967" relation="AuxZ"/>
+    <word id="103664967" form="ἐκκρούεται" div_chapter="2" lemma="ἐκκρούω" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103664968" form="αὐτῶν" div_chapter="2" lemma="αὐτός" postag="p-p---mg-" head="103664970" relation="ATR"/>
+    <word id="103664969" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103664970" relation="ATR"/>
+    <word id="103664970" form="κίνησις" div_chapter="2" lemma="κίνησις" postag="n-s---fn-" head="103664967" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664971" form="ὑφ’" div_chapter="2" lemma="ὑπό" postag="r--------" head="103664967" relation="AuxP"/>
+    <word id="103664972" form="ἑτέρας" div_chapter="2" lemma="ἕτερος" postag="p-s---fg-" head="103664973" relation="ATR"/>
+    <word id="103664973" form="κινήσεως" div_chapter="2" lemma="κίνησις" postag="n-s---fg-" head="103664971" relation="OBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103664974" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212305" id="61" document_id="0086-008" analysis="auto">
+    <word id="103664975" form="τεχνικώτατος" div_chapter="2" lemma="τεχνικός" postag="a-s---mns" head="103664977" relation="PNOM"/>
+    <word id="103664976" form="δ’" div_chapter="2" lemma="δέ" postag="c--------" head="103664977" relation="AuxY"/>
+    <word id="103664977" form="ἐστὶ" div_chapter="2" lemma="εἰμί" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664978" form="κριτὴς" div_chapter="2" lemma="κριτής" postag="n-s---mn-" head="103664977" relation="SBJ" animacy="human" sense="evaluator.n.01"/>
+    <word id="103664979" form="ἐνυπνίων" div_chapter="2" lemma="ἐνύπνιον" postag="n-p---ng-" head="103664978" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103664980" form="ὅστις" div_chapter="2" lemma="ὅστις" postag="p-s---mn-" head="103664981" relation="SBJ"/>
+    <word id="103664981" form="δύναται" div_chapter="2" lemma="δύναμαι" postag="v3spim---" head="103664978" relation="ATR"/>
+    <word id="103664982" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664983" relation="ATR"/>
+    <word id="103664983" form="ὁμοιότητας" div_chapter="2" lemma="ὁμοιότης" postag="n-p---fa-" head="103664984" relation="OBJ" animacy="nonconc" sense="likeness.n.01"/>
+    <word id="103664984" form="θεωρεῖν" div_chapter="2" lemma="θεωρέω" postag="v--pna---" head="103664981" relation="OBJ"/>
+    <word id="103664985" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212306" id="62" document_id="0086-008" analysis="auto">
+    <word id="103664986" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664988" relation="ATR"/>
+    <word id="103664987" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103664991" relation="AuxY"/>
+    <word id="103664988" form="εὐθυονειρίας" div_chapter="2" lemma="εὐθυονειρία" postag="n-p---fa-" head="103664989" relation="OBJ" animacy="nonconc"/>
+    <word id="103664989" form="κρίνειν" div_chapter="2" lemma="κρίνω" postag="v--pna---" head="103664991" relation="SBJ"/>
+    <word id="103664990" form="παντός" div_chapter="2" lemma="πᾶς" postag="p-s---ng-" head="103664988" relation="ATR"/>
+    <word id="103664991" form="ἐστιν" div_chapter="2" lemma="εἰμί" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103664992" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212307" id="63" document_id="0086-008" analysis="auto">
+    <word id="103664993" form="λέγω" div_chapter="2" lemma="λέγω" postag="v1spia---" head="0" relation="PRED"/>
+    <word id="103664994" form="δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="103664993" relation="AuxY"/>
+    <word id="103664995" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103664996" relation="ATR"/>
+    <word id="103664996" form="ὁμοιότητας" div_chapter="2" lemma="ὁμοιότης" postag="n-p---fa-" head="103664993" relation="OBJ" animacy="nonconc" sense="likeness.n.01"/>
+    <word id="103664997" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103664998" form="ὅτι" div_chapter="2" lemma="ὅτι" postag="c--------" head="103664993" relation="AuxC"/>
+    <word id="103664999" form="παραπλήσια" div_chapter="2" lemma="παραπλήσιος" postag="a-p---nn-" head="103665000" relation="PNOM"/>
+    <word id="103665000" form="συμβαίνει" div_chapter="2" lemma="συμβαίνω" postag="v3spia---" head="103664998" relation="OBJ"/>
+    <word id="103665001" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---nn-" head="103665002" relation="ATR"/>
+    <word id="103665002" form="φαντάσματα" div_chapter="2" lemma="φάντασμα" postag="n-p---nn-" head="103665000" relation="SBJ" animacy="nonconc" sense="display.n.03"/>
+    <word id="103665003" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---nd-" head="103665007" relation="ATR"/>
+    <word id="103665004" form="ἐν" div_chapter="2" lemma="ἐν" postag="r--------" head="103665007" relation="AuxP"/>
+    <word id="103665005" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---nd-" head="103665006" relation="ATR"/>
+    <word id="103665006" form="ὕδασιν" div_chapter="2" lemma="ὕδωρ" postag="n-p---nd-" head="103665004" relation="ATR" animacy="natobj" sense="water.n.01"/>
+    <word id="103665007" form="εἰδώλοις" div_chapter="2" lemma="εἴδωλον" postag="n-p---nd-" head="103664999" relation="ADV" animacy="nonconc" sense="image.n.01"/>
+    <word id="103665008" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665009" form="καθάπερ" div_chapter="2" lemma="καθά" postag="c--------" head="103665000" relation="AuxC"/>
+    <word id="103665010" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665011" relation="AuxZ"/>
+    <word id="103665011" form="πρότερον" div_chapter="2" lemma="πρότερος" postag="d-------c" head="103665012" relation="ADV"/>
+    <word id="103665012" form="εἴπομεν" div_chapter="2" lemma="λέγω" postag="v1paia---" head="103665009" relation="ADV"/>
+    <word id="103665013" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212308" id="64" document_id="0086-008" analysis="auto">
+    <word id="103665014" form="ἐκεῖ" div_chapter="2" lemma="ἐκεῖ" postag="d--------" head="103665025" relation="ADV"/>
+    <word id="103665015" form="δέ" div_chapter="2" lemma="δέ" postag="c--------" head="103665025" relation="AuxY"/>
+    <word id="103665016" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665017" form="ἂν" div_chapter="2" lemma="ἐάν" postag="c--------" head="103665025" relation="AuxC"/>
+    <word id="103665018" form="πολλὴ" div_chapter="2" lemma="πολύς" postag="a-s---fn-" head="103665019" relation="PNOM"/>
+    <word id="103665019" form="γίνηται" div_chapter="2" lemma="γίγνομαι" postag="v3spsm---" head="103665017" relation="ADV"/>
+    <word id="103665020" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103665021" relation="ATR"/>
+    <word id="103665021" form="κίνησις" div_chapter="2" lemma="κίνησις" postag="n-s---fn-" head="103665019" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103665022" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665023" form="οὐδὲν" div_chapter="2" lemma="οὐδείς" postag="p-s---na-" head="103665024" relation="ADV"/>
+    <word id="103665024" form="ὁμοία" div_chapter="2" lemma="ὅμοιος" postag="a-s---fn-" head="103665025" relation="PNOM"/>
+    <word id="103665025" form="γίνεται" div_chapter="2" lemma="γίγνομαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103665026" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103665027" relation="ATR"/>
+    <word id="103665027" form="ἔμφασις" div_chapter="2" lemma="ἔμφασις" postag="n-s---fn-" head="103665028" relation="SBJ_CO" animacy="nonconc" sense="appearance.n.01"/>
+    <word id="103665028" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665025" relation="COORD"/>
+    <word id="103665029" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---nn-" head="103665030" relation="ATR"/>
+    <word id="103665030" form="εἴδωλα" div_chapter="2" lemma="εἴδωλον" postag="n-p---nn-" head="103665028" relation="SBJ_CO" animacy="nonconc" sense="image.n.01"/>
+    <word id="103665031" form="τοῖς" div_chapter="2" lemma="ὁ" postag="l-p---md-" head="103665032" relation="ATR"/>
+    <word id="103665032" form="ἀληθινοῖς" div_chapter="2" lemma="ἀληθινός" postag="a-p---md-" head="103665030" relation="ATR"/>
+    <word id="103665033" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212309" id="65" document_id="0086-008" analysis="auto">
+    <word id="103665034" form="δεινὸς" div_chapter="2" lemma="δεινός" postag="a-s---mn-" head="103665039" relation="PNOM"/>
+    <word id="103665035" form="δὴ" div_chapter="2" lemma="δή" postag="g--------" head="103665039" relation="AuxY"/>
+    <word id="103665036" form="τὰς" div_chapter="2" lemma="ὁ" postag="l-p---fa-" head="103665037" relation="ATR"/>
+    <word id="103665037" form="ἐμφάσεις" div_chapter="2" lemma="ἔμφασις" postag="n-p---fa-" head="103665038" relation="OBJ" animacy="nonconc" sense="appearance.n.01"/>
+    <word id="103665038" form="κρίνειν" div_chapter="2" lemma="κρίνω" postag="v--pna---" head="103665039" relation="SBJ"/>
+    <word id="103665039" form="εἴη" div_chapter="2" lemma="εἰμί" postag="v3spoa---" head="0" relation="PRED"/>
+    <word id="103665040" form="ἂν" div_chapter="2" lemma="ἄν" postag="g--------" head="103665039" relation="AuxY"/>
+    <word id="103665041" form="ὁ" div_chapter="2" lemma="ὁ" postag="l-s---mn-" head="103665042" relation="ATR"/>
+    <word id="103665042" form="δυνάμενος" div_chapter="2" lemma="δύναμαι" postag="v-sppmmn-" head="103665039" relation="SBJ"/>
+    <word id="103665043" form="ταχὺ" div_chapter="2" lemma="ταχύς" postag="a-s---na-" head="103665044" relation="ADV"/>
+    <word id="103665044" form="διαισθάνεσθαι" div_chapter="2" lemma="διαισθάνομαι" postag="v--pnm---" head="103665045" relation="OBJ_CO"/>
+    <word id="103665045" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665042" relation="COORD"/>
+    <word id="103665046" form="συνορᾶν" div_chapter="2" lemma="συνοράω" postag="v--pna---" head="103665045" relation="OBJ_CO"/>
+    <word id="103665047" form="τὰ" div_chapter="2" lemma="ὁ" postag="l-p---na-" head="103665048" relation="ATR"/>
+    <word id="103665048" form="διαπεφορημένα" div_chapter="2" lemma="διαφορέω" postag="v-prpmna-" head="103665049" relation="OBJ_CO"/>
+    <word id="103665049" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665046" relation="COORD"/>
+    <word id="103665050" form="διεστραμμένα" div_chapter="2" lemma="διαστρέφω" postag="v-prpmna-" head="103665049" relation="OBJ_CO"/>
+    <word id="103665051" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103665052" relation="ATR"/>
+    <word id="103665052" form="εἰδώλων" div_chapter="2" lemma="εἴδωλον" postag="n-p---ng-" head="103665050" relation="OBJ" animacy="nonconc" sense="image.n.01"/>
+    <word id="103665053" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665054" form="ὅτι" div_chapter="2" lemma="ὅτι" postag="c--------" head="103665038" relation="AuxC"/>
+    <word id="103665055" form="ἐστὶν" div_chapter="2" lemma="εἰμί" postag="v3spia---" head="103665054" relation="ADV"/>
+    <word id="103665056" form="ἀνθρώπου" div_chapter="2" lemma="ἄνθρωπος" postag="n-s---mg-" head="103665059" relation="PNOM_CO" animacy="human" sense="man.n.01"/>
+    <word id="103665057" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103665059" relation="AuxY"/>
+    <word id="103665058" form="ἵππου" div_chapter="2" lemma="ἵππος" postag="n-s---mg-" head="103665059" relation="PNOM_CO" animacy="animal" sense="horse.n.01"/>
+    <word id="103665059" form="ἢ" div_chapter="2" lemma="ἤ" postag="c--------" head="103665055" relation="COORD"/>
+    <word id="103665060" form="ὁτουδήποτε" div_chapter="2" lemma="ὅστις" postag="p-s---mg-" head="103665059" relation="PNOM_CO"/>
+    <word id="103665061" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212310" id="66" document_id="0086-008" analysis="auto">
+    <word id="103665062" form="κα-" div_chapter="2" lemma="καί" postag="c--------" head="103665067" relation="AuxY"/>
+    <word id="103665063" form="κἀκεῖ" div_chapter="2" lemma="ἐκεῖ" postag="d--------" head="103665067" relation="ADV"/>
+    <word id="103665064" form="δὴ" div_chapter="2" lemma="δή" postag="g--------" head="103665067" relation="AuxY"/>
+    <word id="103665065" form="ὁμοίως" div_chapter="2" lemma="ὅμοιος" postag="d--------" head="103665067" relation="ADV"/>
+    <word id="103665066" form="τι" div_chapter="2" lemma="τις" postag="p-s---na-" head="103665067" relation="ADV"/>
+    <word id="103665067" form="δύναται" div_chapter="2" lemma="δύναμαι" postag="v3spim---" head="0" relation="PRED"/>
+    <word id="103665068" form="τὸ" div_chapter="2" lemma="ὁ" postag="l-s---nn-" head="103665069" relation="ATR"/>
+    <word id="103665069" form="ἐνύπνιον" div_chapter="2" lemma="ἐνύπνιον" postag="n-s---nn-" head="103665067" relation="SBJ" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103665070" form="τοῦτο" div_chapter="2" lemma="οὗτος" postag="p-s---nn-" head="103665069" relation="ATR"/>
+    <word id="103665071" form="·" div_chapter="2" lemma="·" postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212311" id="67" document_id="0086-008" analysis="auto">
+    <word id="103665072" form="ἡ" div_chapter="2" lemma="ὁ" postag="l-s---fn-" head="103665074" relation="ATR"/>
+    <word id="103665073" form="γὰρ" div_chapter="2" lemma="γάρ" postag="g--------" head="103665075" relation="AuxY"/>
+    <word id="103665074" form="κίνησις" div_chapter="2" lemma="κίνησις" postag="n-s---fn-" head="103665075" relation="SBJ" animacy="nonconc" sense="movement.n.03"/>
+    <word id="103665075" form="ἐκκόπτει" div_chapter="2" lemma="ἐκκόπτω" postag="v3spia---" head="0" relation="PRED"/>
+    <word id="103665076" form="τὴν" div_chapter="2" lemma="ὁ" postag="l-s---fa-" head="103665077" relation="ATR"/>
+    <word id="103665077" form="εὐθυονειρίαν" div_chapter="2" lemma="εὐθυονειρία" postag="n-s---fa-" head="103665075" relation="OBJ" animacy="nonconc"/>
+    <word id="103665078" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+  <sentence struct_id="212312" id="68" document_id="0086-008" analysis="auto">
+    <word id="103665079" form="τί" div_chapter="2" lemma="τίς" postag="p-s---nn-" head="103665082" relation="PNOM"/>
+    <word id="103665080" form="μὲν" div_chapter="2" lemma="μέν" postag="g--------" head="103665096" relation="AuxY"/>
+    <word id="103665081" form="οὖν" div_chapter="2" lemma="οὖν" postag="g--------" head="103665096" relation="AuxY"/>
+    <word id="103665082" form="ἐστὶν" div_chapter="2" lemma="εἰμί" postag="v3spia---" head="103665096" relation="PRED_CO"/>
+    <word id="103665083" form="ὕπνος" div_chapter="2" lemma="ὕπνος" postag="n-s---mn-" head="103665084" relation="SBJ_CO" animacy="nonconc" sense="sleep.n.01"/>
+    <word id="103665084" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665082" relation="COORD"/>
+    <word id="103665085" form="ἐνύπνιον" div_chapter="2" lemma="ἐνύπνιον" postag="n-s---nn-" head="103665084" relation="SBJ_CO" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103665086" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665087" form="καὶ" div_chapter="2" lemma="καί" postag="c--------" head="103665096" relation="AuxY"/>
+    <word id="103665088" form="διὰ" div_chapter="2" lemma="διά" postag="r--------" head="103665093" relation="AuxP"/>
+    <word id="103665089" form="τίν’" div_chapter="2" lemma="τίς" postag="p-s---ca-" head="103665090" relation="ATR"/>
+    <word id="103665090" form="αἰτίαν" div_chapter="2" lemma="αἰτία" postag="n-s---fa-" head="103665088" relation="ADV" animacy="nonconc" sense="cause.n.01"/>
+    <word id="103665091" form="ἑκάτερον" div_chapter="2" lemma="ἑκάτερος" postag="p-s---nn-" head="103665093" relation="SBJ"/>
+    <word id="103665092" form="αὐτῶν" div_chapter="2" lemma="αὐτός" postag="p-p---ng-" head="103665091" relation="ATR"/>
+    <word id="103665093" form="γίνεται" div_chapter="2" lemma="γίγνομαι" postag="v3spim---" head="103665096" relation="PRED_CO"/>
+    <word id="103665094" form="," div_chapter="2" lemma="," postag="u--------" head="0" relation="AuxX"/>
+    <word id="103665095" form="ἔτι" div_chapter="2" lemma="ἔτι" postag="d--------" head="103665103" relation="ADV"/>
+    <word id="103665096" form="δὲ" div_chapter="2" lemma="δέ" postag="c--------" head="0" relation="COORD"/>
+    <word id="103665097" form="περὶ" div_chapter="2" lemma="περί" postag="r--------" head="103665103" relation="AuxP"/>
+    <word id="103665098" form="τῆς" div_chapter="2" lemma="ὁ" postag="l-s---fg-" head="103665102" relation="ATR"/>
+    <word id="103665099" form="ἐκ" div_chapter="2" lemma="ἐκ" postag="r--------" head="103665102" relation="AuxP"/>
+    <word id="103665100" form="τῶν" div_chapter="2" lemma="ὁ" postag="l-p---ng-" head="103665101" relation="ATR"/>
+    <word id="103665101" form="ἐνυπνίων" div_chapter="2" lemma="ἐνύπνιον" postag="n-p---ng-" head="103665099" relation="ATR" animacy="nonconc" sense="dream.n.01"/>
+    <word id="103665102" form="μαντικῆς" div_chapter="2" lemma="μαντικός" postag="a-s---fg-" head="103665097" relation="ADV"/>
+    <word id="103665103" form="εἴρηται" div_chapter="2" lemma="λέγω" postag="v3srim---" head="103665096" relation="PRED_CO"/>
+    <word id="103665104" form="." div_chapter="2" lemma="." postag="u--------" head="0" relation="AuxK"/>
+  </sentence>
+</treebank>

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.hs-augsburg.de)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

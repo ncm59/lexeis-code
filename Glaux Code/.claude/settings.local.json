@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Content \"C:\\\\Users\\\\navee\\\\Desktop\\\\Glaux Code\\\\Aristotle xmls\\\\0086-001.xml\" -TotalCount 30)",
+      "PowerShell(python \"C:\\\\Users\\\\navee\\\\Desktop\\\\Glaux Code\\\\verify_norm.py\")"
+    ]
+  }
+}
